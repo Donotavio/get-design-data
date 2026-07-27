@@ -86,21 +86,22 @@ Sem gerar `.exe`, o cliente com Python pode rodar do código com **`run.bat`**.
 
 ## Estado atual (verificado com dados reais)
 
-- ✅ **14 snapshots de tokens** reais e válidos contra o schema: `slds, gestalt,
-  spectrum, radix, carbon, fluent-2, polaris, paste, material-3, antd, base, mui,
-  mantine, chakra` (ex.: radix 6048, spectrum 2419, carbon 2020 tokens).
+- ✅ **18 snapshots de tokens** reais e válidos contra o schema — todos os design
+  systems que têm tokens: `slds, gestalt, spectrum, radix, carbon, fluent-2, polaris,
+  paste, material-3, antd, base, mui, mantine, chakra, primer, canvas, pajamas,
+  atlassian` (ex.: radix 6048, spectrum 2419, carbon 2020, primer 1918 tokens).
+  Formatos: JSON direto, `import-js` (Node), `parse-css` (CSS custom properties) e
+  geração algorítmica (Material 3). `apple-hig` e `ai-elements` não têm tokens próprios.
 - ✅ **Guidelines + componentes** via httpx (SSR): carbon, mui (94), antd (85),
   gestalt (80), fluent-2…
 - ✅ **Guidelines SPA via headless**: material-3 (foundations renderizadas).
 - ✅ **Galerias estáticas** (brutalist, cssda) com thumbnails; **Cloudflare via
   headless** (land-book: 403 no fetch simples → 27 entradas via Playwright).
 - ✅ Viewer HTML, manifesto resiliente, degradação graciosa sem Chromium.
-- ⏳ **A completar** (extrator/registro prontos, faltam ligar no snapshot): tokens de
-  `atlassian`, `primer`, `pajamas` (GitLab), `canvas` (Workday). Ver "known-unknowns"
-  no plano.
 - ⏳ Seletores específicos para melhorar o parsing de algumas galerias (land-book/
   lapa) e nomes das entradas do brutalist (hoje heurística genérica).
-- ⏳ Build/instalador Windows não testados nesta máquina (macOS); config pronta.
+- ⏳ Assinatura do `.exe` com `signtool` (requer certificado) e teste de *runtime* do
+  instalador num Windows real (o CI compila e empacota, mas não executa o app).
 
 ## Licenças e riscos
 

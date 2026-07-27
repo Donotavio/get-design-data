@@ -16,6 +16,9 @@ const OUT_DIR = resolve(HERE, "../../snapshots/tokens");
 const SLDS = "https://cdn.jsdelivr.net/npm/@salesforce-ux/design-system@2.264.0/design-tokens/dist";
 const GESTALT = "https://cdn.jsdelivr.net/npm/gestalt-design-tokens@177.0.12/dist/json/classic";
 const SPECTRUM = "https://raw.githubusercontent.com/adobe/spectrum-design-data/main/packages/tokens/src";
+const PRIMER = "https://cdn.jsdelivr.net/npm/@primer/primitives@11.9.0/dist/css";
+const WORKDAY = "https://cdn.jsdelivr.net/npm/@workday/canvas-tokens-web@4.3.0/css";
+const GITLAB = "https://cdn.jsdelivr.net/npm/@gitlab/ui/src/tokens/build/css";
 
 // Tabela de fontes de tokens (build-time). ------------------------------------
 const SOURCES = [
@@ -32,8 +35,20 @@ const SOURCES = [
       typography: `${SPECTRUM}/typography.json`,
     } },
 
+  // parse-css (CSS custom properties resolvidas, sem npm install)
+  { slug: "primer", name: "GitHub Primer", license: "MIT", method: "parse-css",
+    files: { light: `${PRIMER}/functional/themes/light.css`, dark: `${PRIMER}/functional/themes/dark.css` } },
+  { slug: "canvas", name: "Workday Canvas", license: "CC-BY-ND-4.0", method: "parse-css",
+    files: {
+      base: `${WORKDAY}/base/_variables.css`, system: `${WORKDAY}/system/_variables.css`,
+      brand: `${WORKDAY}/brand/_variables.css`, component: `${WORKDAY}/component/_variables.css`,
+    } },
+  { slug: "pajamas", name: "GitLab Pajamas", license: "MIT", method: "parse-css",
+    files: { tokens: `${GITLAB}/tokens.css` } },
+
   // import-js sem React
   { slug: "radix", name: "Radix UI", license: "MIT", method: "import-js", fn: "radix" },
+  { slug: "atlassian", name: "Atlassian Design System", license: "Apache-2.0", method: "import-js", fn: "atlassian" },
   { slug: "carbon", name: "IBM Carbon", license: "Apache-2.0", method: "import-js", fn: "carbon" },
   { slug: "fluent-2", name: "Fluent 2", license: "MIT", method: "import-js", fn: "fluent" },
   { slug: "polaris", name: "Shopify Polaris", license: "MIT", method: "import-js", fn: "polaris" },
@@ -74,9 +89,39 @@ async function runImportJs(src) {
   return fn();
 }
 
+async function fetchText(url) {
+  const r = await fetch(url, { headers: { "User-Agent": "get-design-data-snapshot/0.1" } });
+  if (!r.ok) throw new Error(`HTTP ${r.status} em ${url}`);
+  return r.text();
+}
+
+function parseCssVars(text) {
+  const out = {};
+  const re = /--([a-zA-Z0-9-]+)\s*:\s*([^;]+);/g;
+  let m;
+  while ((m = re.exec(text))) out[m[1]] = m[2].trim();
+  return out;
+}
+
+async function runParseCss(src) {
+  const merged = {};
+  const errs = [];
+  for (const [group, url] of Object.entries(src.files)) {
+    try {
+      const vars = parseCssVars(await fetchText(url));
+      if (Object.keys(vars).length) merged[group] = vars;
+    } catch (e) {
+      errs.push(e.message);
+    }
+  }
+  if (!Object.keys(merged).length) throw new Error(`nenhuma var CSS (${errs.join("; ")})`);
+  return { pkg: null, format: "css", tokens: merged, raw: merged, notes: errs.length ? `parcial: ${errs.join("; ")}` : undefined };
+}
+
 async function processOne(src) {
   let raw;
   if (src.method === "fetch-json") raw = await runFetchJson(src);
+  else if (src.method === "parse-css") raw = await runParseCss(src);
   else if (src.method === "import-js") raw = await runImportJs(src);
   else throw new Error(`método desconhecido: ${src.method}`);
 

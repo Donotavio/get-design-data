@@ -14,7 +14,8 @@
     "@carbon/themes": "^11.77.0",
     "@fluentui/tokens": "^1.0.0-alpha.23",
     "@shopify/polaris-tokens": "^9.4.2",
-    "@twilio-paste/design-tokens": "^10.15.0"
+    "@twilio-paste/design-tokens": "^10.15.0",
+    "@atlaskit/tokens": "^16.3.0"
   },
   "optionalDependencies": {
     "react": "^18.3.1",
