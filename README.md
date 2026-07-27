@@ -63,17 +63,23 @@ ver [`get_design_data/normalize.py`](get_design_data/normalize.py).
 
 ## Build do executável Windows
 
-Numa máquina/VM **Windows** com Python 3.11+ e Node 18+:
+Guia completo (build sem ter Windows + uso do cliente): [`docs/USO-WINDOWS.md`](docs/USO-WINDOWS.md).
 
-```powershell
-powershell -ExecutionPolicy Bypass -File build\build-windows.ps1
-```
+**Você não precisa de uma máquina Windows.** O PyInstaller não faz cross-compile,
+então o build roda no **GitHub Actions** (runner `windows-latest`):
 
-O script: instala deps → gera o snapshot → **embute o Chromium**
-(`PLAYWRIGHT_BROWSERS_PATH=0` + `--collect-all playwright`) → roda o PyInstaller
-em **`--onedir`** → gera o instalador **Inno Setup** (instala em `%LOCALAPPDATA%`,
-cria atalho). Ver a justificativa dessas escolhas em `docs/PLANO.md` (a abordagem
-onefile / "provisionar Chromium no 1º uso" foi descartada por ser frágil).
+- Manual: aba **Actions → build-windows → Run workflow** → baixe o artefato
+  (instalador `.exe` + zip portátil).
+- Release: `git tag v0.1.0 && git push origin v0.1.0` → publica um Release com os binários.
+
+O workflow ([`.github/workflows/build-windows.yml`](.github/workflows/build-windows.yml))
+faz: deps → snapshot de tokens → **Chromium embutido** (`PLAYWRIGHT_BROWSERS_PATH=0`
++ `--collect-all playwright`) → PyInstaller **`--onedir`** → instalador **Inno Setup**
+(`%LOCALAPPDATA%`, cria atalho). A justificativa dessas escolhas está em `docs/PLANO.md`
+(onefile / "provisionar Chromium no 1º uso" foi descartada por ser frágil).
+
+Numa máquina Windows local, o mesmo build sai de: `build\build-windows.ps1`.
+Sem gerar `.exe`, o cliente com Python pode rodar do código com **`run.bat`**.
 
 > **Assine** o `.exe`/setup com `signtool` (idealmente cert EV) para evitar
 > falso-positivo do SmartScreen/Defender.
