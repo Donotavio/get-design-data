@@ -134,7 +134,29 @@ export async function base() {
   return { pkg: `baseui@${await pkgVersion("baseui")}`, format: "js", tokens: plain({ colors, typography, sizing, borders, lighting }) };
 }
 
+export async function atlassian() {
+  const { createRequire } = await import("node:module");
+  const require = createRequire(import.meta.url);
+  // @atlaskit/tokens distribui os valores como módulos JS (não JSON). Os valores
+  // padrão (tema claro) ficam em token-default-values; tentamos alguns caminhos.
+  const candidates = [
+    "@atlaskit/tokens/token-default-values",
+    "@atlaskit/tokens/dist/cjs/artifacts/token-default-values.js",
+    "@atlaskit/tokens/dist/cjs/entry-points/token-default-values.js",
+  ];
+  let mod = null, used = null;
+  for (const c of candidates) {
+    try { mod = require(c); used = c; break; } catch { /* tenta o próximo */ }
+  }
+  if (!mod) throw new Error("token-default-values não importável de @atlaskit/tokens");
+  const vals = mod.default || mod;
+  return {
+    pkg: `@atlaskit/tokens@${await pkgVersion("@atlaskit/tokens")}`,
+    format: "js", tokens: vals, notes: `valores padrão via ${used}`,
+  };
+}
+
 export const EXTRACTORS = {
   radix, carbon, fluent, polaris, paste, material,
-  mui, antd, mantine, chakra, base,
+  mui, antd, mantine, chakra, base, atlassian,
 };
