@@ -42,38 +42,75 @@ def page_text(html: str, max_chars: int = 20000) -> str:
 # --- Inventário de componentes (heurístico) --------------------------------
 
 _COMPONENT_RE = re.compile(r"^[A-Z][A-Za-z0-9]+(?: [A-Z][A-Za-z0-9]+){0,3}$")
-_SKIP = {
+_HREF_MARKERS = ("component", "/web/", "/react", "/page/", "/primitives/")
+# Segmentos de URL que são seção/framework, não o nome do componente.
+_SKIP_SEG = {
+    "components", "component", "web", "react", "vue", "angular", "core", "page",
+    "usage", "code", "accessibility", "overview", "design", "guidelines", "spec",
+    "specs", "examples", "example", "api", "props", "docs", "ios", "android", "css",
+    "figma", "dev", "main", "index", "primitives", "utilities", "utility", "get-started",
+    "getting-started", "content", "behavior", "tokens", "foundations", "patterns",
+}
+_NAME_SKIP = {
     "Get Started", "Getting Started", "Sign In", "Log In", "Learn More", "Read More",
     "Github", "GitHub", "Figma", "Overview", "Home", "Docs", "Documentation", "Blog",
     "Components", "Foundations", "Patterns", "Guidelines", "Design", "Resources",
+    "Usage", "Code", "Accessibility", "Introduction", "Changelog", "Roadmap",
+    "All Components", "Components Overview", "Component Status", "Component Index",
+    "Development", "Migration Guides", "Feature Flags", "Accessibility Status",
+    "Rails", "Product", "Linting", "Icon",
 }
 
 
-def component_names(html: str, base_url: str = "") -> List[Dict[str, str]]:
-    """Heurística: coleta nomes de componentes a partir de links/headings.
+def _name_from_href(href: str) -> Optional[str]:
+    """Deriva o nome do componente a partir do slug da URL.
 
-    É deliberadamente conservadora (títulos curtos em Title Case). Não pretende
-    ser exaustiva; o objetivo é um inventário aproximado por design system.
+    Ex.: `/components/web/react/core/accordion/usage` -> "Accordion";
+         `/material-ui/react-button/` -> "Button".
+    """
+    path = urlparse(href).path.strip("/")
+    if not path:
+        return None
+    segs = [s for s in path.split("/") if s and s.lower() not in _SKIP_SEG]
+    if not segs:
+        return None
+    slug = re.sub(r"^(react|vue|web|ng|ios|android)[-_]", "", segs[-1], flags=re.I)
+    slug = slug.replace("_", "-")
+    if not re.match(r"^[a-z0-9][a-z0-9-]{1,39}$", slug, re.I):
+        return None
+    name = " ".join(w.capitalize() for w in slug.split("-") if w)
+    return name or None
+
+
+def component_names(html: str, base_url: str = "") -> List[Dict[str, str]]:
+    """Coleta nomes de componentes a partir de links de rota de componente.
+
+    Para cada `<a>` cujo href aponta para uma página de componente, prefere o
+    texto do link quando limpo (ex.: MUI/Ant) e cai no slug da URL quando o texto
+    é ruidoso (ex.: Fluent, cujo link concatena preview+nome+descrição). Não
+    pretende ser exaustivo — é um inventário aproximado por design system.
     """
     soup = _soup(html)
-    seen = {}
-    # 1) links cujo href sugere uma página de componente
+    seen: Dict[str, Dict[str, str]] = {}
     for a in soup.find_all("a", href=True):
-        name = a.get_text(strip=True)
-        if not name or len(name) > 40 or name in _SKIP:
-            continue
         href = a["href"]
-        if not _COMPONENT_RE.match(name):
+        if not any(m in href.lower() for m in _HREF_MARKERS):
             continue
-        low = href.lower()
-        if any(seg in low for seg in ("component", "/web/", "/react", "/page/", "/components/")):
-            url = urljoin(base_url, href) if base_url else href
-            seen.setdefault(name, {"name": name, "url": url})
-    # 2) fallback: headings h2/h3 em Title Case
+        text = a.get_text(strip=True)
+        if text and len(text) <= 40 and text not in _NAME_SKIP and _COMPONENT_RE.match(text):
+            name = text
+        else:
+            name = _name_from_href(href)
+        if not name or name in _NAME_SKIP:
+            continue
+        url = urljoin(base_url, href) if base_url else href
+        seen.setdefault(name, {"name": name, "url": url})
+
+    # fallback: headings h2/h3 em Title Case
     if len(seen) < 5:
         for h in soup.find_all(["h2", "h3"]):
             name = h.get_text(strip=True)
-            if name and _COMPONENT_RE.match(name) and name not in _SKIP and len(name) <= 40:
+            if name and _COMPONENT_RE.match(name) and name not in _NAME_SKIP and len(name) <= 40:
                 seen.setdefault(name, {"name": name, "url": base_url})
     return list(seen.values())
 
