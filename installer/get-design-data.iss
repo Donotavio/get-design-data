@@ -7,7 +7,11 @@
 ;   "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" installer\get-design-data.iss
 
 #define AppName "get-design-data"
-#define AppVersion "0.1.0"
+; A versão pode ser passada pelo CI a partir da tag: ISCC /DAppVersion=0.2.0 ...
+; Sem override, usa o default abaixo.
+#ifndef AppVersion
+  #define AppVersion "0.2.0"
+#endif
 #define AppExe "get-design-data.exe"
 
 [Setup]
@@ -23,7 +27,7 @@ Compression=lzma2
 SolidCompression=yes
 ArchitecturesInstallIn64BitMode=x64
 ; Assine o setup depois (signtool) para reduzir avisos do SmartScreen/Defender:
-;   signtool sign /fd SHA256 /a build\installer-out\get-design-data-setup-0.1.0.exe
+;   signtool sign /fd SHA256 /a build\installer-out\get-design-data-setup-{#AppVersion}.exe
 
 [Files]
 ; Copia a pasta --onedir inteira (inclui Chromium embutido).

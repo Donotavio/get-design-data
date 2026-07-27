@@ -13,13 +13,14 @@ Windows na nuvem — você não precisa de Windows nenhum.
 **Rodar sob demanda:**
 1. No GitHub, abra a aba **Actions** → workflow **build-windows** → **Run workflow**.
 2. Ao terminar (~5–10 min), baixe o artefato **`get-design-data-windows`**, que contém:
-   - `get-design-data-setup-0.1.0.exe` — o instalador para o cliente;
+   - `get-design-data-setup-<versão>.exe` — o instalador para o cliente
+     (em build manual sem tag a versão sai como `0.0.0-dev`);
    - `get-design-data-portable.zip` — a pasta portátil (alternativa sem instalar).
 
 **Gerar um Release (recomendado para distribuir):**
 ```bash
-git tag v0.1.0
-git push origin v0.1.0
+git tag vX.Y.Z        # ex.: v0.2.0 — a versão do instalador vem daqui
+git push origin vX.Y.Z
 ```
 A tag dispara o workflow e publica um **Release** com o instalador e o zip anexados
 — é só mandar o link do Release para o cliente.
@@ -42,7 +43,7 @@ OV/standard acumula reputação com o tempo. A lógica está em `build/sign.ps1`
 
 ## B) O cliente instala e usa (fluxo do usuário final)
 
-1. Recebe o **`get-design-data-setup-0.1.0.exe`** e dá **duplo-clique**.
+1. Recebe o **`get-design-data-setup-<versão>.exe`** e dá **duplo-clique**.
    - Instala em `%LOCALAPPDATA%\get-design-data` (não precisa de admin) e cria
      atalhos no Menu Iniciar e na Área de trabalho.
    - Se aparecer o aviso azul do **SmartScreen** (quando o `.exe` não está assinado):

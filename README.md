@@ -70,7 +70,8 @@ então o build roda no **GitHub Actions** (runner `windows-latest`):
 
 - Manual: aba **Actions → build-windows → Run workflow** → baixe o artefato
   (instalador `.exe` + zip portátil).
-- Release: `git tag v0.1.0 && git push origin v0.1.0` → publica um Release com os binários.
+- Release: `git tag vX.Y.Z && git push origin vX.Y.Z` → publica um Release com os
+  binários (a versão do instalador vem da tag).
 
 O workflow ([`.github/workflows/build-windows.yml`](.github/workflows/build-windows.yml))
 faz: deps → snapshot de tokens → **Chromium embutido** (`PLAYWRIGHT_BROWSERS_PATH=0`

@@ -55,9 +55,13 @@ jobs:
         run: ./build/sign.ps1 -Path "build/dist/get-design-data/get-design-data.exe"
 
       - name: Instalador (Inno Setup)
+        shell: pwsh
         run: |
+          # Versão vem da tag (v0.2.0 -> 0.2.0). Em build manual (sem tag) usa 0.0.0-dev.
+          $ver = if ($env:GITHUB_REF -like 'refs/tags/v*') { $env:GITHUB_REF_NAME -replace '^v','' } else { '0.0.0-dev' }
+          Write-Host "AppVersion = $ver"
           choco install innosetup -y --no-progress
-          & "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" installer/get-design-data.iss
+          & "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" "/DAppVersion=$ver" installer/get-design-data.iss
 
       - name: Assinar instalador (opcional — só se houver certificado)
         env:
