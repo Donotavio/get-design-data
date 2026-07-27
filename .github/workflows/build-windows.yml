@@ -45,7 +45,7 @@ jobs:
       - name: PyInstaller (--onedir)
         env:
           PLAYWRIGHT_BROWSERS_PATH: "0"
-        run: pyinstaller build/get-design-data.spec --noconfirm
+        run: pyinstaller build/get-design-data.spec --noconfirm --distpath build/dist --workpath build/work
 
       - name: Instalador (Inno Setup)
         run: |

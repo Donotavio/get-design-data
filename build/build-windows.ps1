@@ -23,7 +23,7 @@ $env:PLAYWRIGHT_BROWSERS_PATH = "0"   # instala o Chromium DENTRO do pacote play
 playwright install chromium
 
 Write-Host "== 4/5 PyInstaller (--onedir) ==" -ForegroundColor Cyan
-pyinstaller build\get-design-data.spec --noconfirm
+pyinstaller build\get-design-data.spec --noconfirm --distpath build\dist --workpath build\work
 
 Write-Host "== 5/5 Instalador (Inno Setup) ==" -ForegroundColor Cyan
 $iscc = "C:\Program Files (x86)\Inno Setup 6\ISCC.exe"

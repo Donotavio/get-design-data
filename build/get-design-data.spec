@@ -54,8 +54,10 @@ exe = EXE(
     console=True,   # console para o cliente ver o progresso
     icon=None,
 )
+# Obs.: `distpath` NÃO é parâmetro do COLLECT (é opção de linha de comando).
+# O build passa `--distpath build/dist --workpath build/work` (ver workflow/ps1),
+# o que faz a saída cair em build/dist/get-design-data (esperado pelo .iss).
 coll = COLLECT(
     exe, a.binaries, a.zipfiles, a.datas,
     strip=False, upx=False, name="get-design-data",
-    distpath=str(ROOT / "build" / "dist"),
 )
