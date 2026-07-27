@@ -1,0 +1,33 @@
+{
+  "name": "get-design-data-snapshot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Pipeline de build (Node) que extrai design tokens das libs e gera snapshots normalizados.",
+  "scripts": {
+    "snapshot": "node run.mjs",
+    "snapshot:nodeps": "node run.mjs slds gestalt spectrum"
+  },
+  "dependencies": {
+    "@material/material-color-utilities": "^0.3.0",
+    "@radix-ui/colors": "^3.0.0",
+    "@carbon/themes": "^11.77.0",
+    "@fluentui/tokens": "^1.0.0-alpha.23",
+    "@shopify/polaris-tokens": "^9.4.2",
+    "@twilio-paste/design-tokens": "^10.15.0"
+  },
+  "optionalDependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "@mui/material": "^6.1.0",
+    "antd": "^5.20.0",
+    "@mantine/core": "^7.13.0",
+    "@mantine/hooks": "^7.13.0",
+    "@chakra-ui/react": "^3.2.0",
+    "@emotion/react": "^11.13.0",
+    "@emotion/styled": "^11.13.0",
+    "baseui": "^14.0.0",
+    "styletron-engine-monolithic": "^0.1.0",
+    "styletron-react": "^6.1.1"
+  }
+}

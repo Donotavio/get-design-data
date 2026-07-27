@@ -1,0 +1,152 @@
+"""Utilitários de extração de HTML (guidelines em texto, componentes, galerias).
+
+Usa BeautifulSoup (lxml). Import sob demanda para não quebrar o CLI sem deps.
+"""
+
+from __future__ import annotations
+
+import re
+from typing import Any, Dict, List, Optional
+from urllib.parse import urljoin, urlparse
+
+
+def _soup(html: str):
+    from bs4 import BeautifulSoup  # type: ignore
+
+    try:
+        return BeautifulSoup(html, "lxml")
+    except Exception:
+        return BeautifulSoup(html, "html.parser")
+
+
+def page_title(html: str) -> str:
+    soup = _soup(html)
+    if soup.title and soup.title.string:
+        return soup.title.string.strip()
+    h1 = soup.find("h1")
+    return h1.get_text(strip=True) if h1 else ""
+
+
+def page_text(html: str, max_chars: int = 20000) -> str:
+    """Texto principal da página, sem scripts/estilos/navegação."""
+    soup = _soup(html)
+    for tag in soup(["script", "style", "noscript", "svg", "nav", "header", "footer"]):
+        tag.decompose()
+    main = soup.find("main") or soup.find("article") or soup.body or soup
+    text = main.get_text(separator="\n", strip=True)
+    # colapsa linhas em branco repetidas
+    text = re.sub(r"\n{3,}", "\n\n", text)
+    return text[:max_chars]
+
+
+# --- Inventário de componentes (heurístico) --------------------------------
+
+_COMPONENT_RE = re.compile(r"^[A-Z][A-Za-z0-9]+(?: [A-Z][A-Za-z0-9]+){0,3}$")
+_SKIP = {
+    "Get Started", "Getting Started", "Sign In", "Log In", "Learn More", "Read More",
+    "Github", "GitHub", "Figma", "Overview", "Home", "Docs", "Documentation", "Blog",
+    "Components", "Foundations", "Patterns", "Guidelines", "Design", "Resources",
+}
+
+
+def component_names(html: str, base_url: str = "") -> List[Dict[str, str]]:
+    """Heurística: coleta nomes de componentes a partir de links/headings.
+
+    É deliberadamente conservadora (títulos curtos em Title Case). Não pretende
+    ser exaustiva; o objetivo é um inventário aproximado por design system.
+    """
+    soup = _soup(html)
+    seen = {}
+    # 1) links cujo href sugere uma página de componente
+    for a in soup.find_all("a", href=True):
+        name = a.get_text(strip=True)
+        if not name or len(name) > 40 or name in _SKIP:
+            continue
+        href = a["href"]
+        if not _COMPONENT_RE.match(name):
+            continue
+        low = href.lower()
+        if any(seg in low for seg in ("component", "/web/", "/react", "/page/", "/components/")):
+            url = urljoin(base_url, href) if base_url else href
+            seen.setdefault(name, {"name": name, "url": url})
+    # 2) fallback: headings h2/h3 em Title Case
+    if len(seen) < 5:
+        for h in soup.find_all(["h2", "h3"]):
+            name = h.get_text(strip=True)
+            if name and _COMPONENT_RE.match(name) and name not in _SKIP and len(name) <= 40:
+                seen.setdefault(name, {"name": name, "url": base_url})
+    return list(seen.values())
+
+
+def registry_components(registry: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """Parseia um registry shadcn (`registry:*` / lista de itens)."""
+    items = registry.get("items") if isinstance(registry, dict) else None
+    if items is None and isinstance(registry, list):
+        items = registry
+    out: List[Dict[str, Any]] = []
+    for it in items or []:
+        if not isinstance(it, dict):
+            continue
+        out.append({
+            "name": it.get("name") or it.get("title"),
+            "type": it.get("type"),
+            "files": [f.get("path") for f in it.get("files", []) if isinstance(f, dict)],
+            "dependencies": it.get("dependencies", []),
+        })
+    return out
+
+
+# --- Galerias (grade de imagens) -------------------------------------------
+
+def gallery_entries(html: str, base_url: str, limit: int = 60) -> List[Dict[str, Optional[str]]]:
+    """Extrai entradas de uma galeria em grade: {name, url, thumbnail}.
+
+    Estratégia genérica: para cada <img>, encontra o <a> ancestral (link do
+    projeto), usa alt/title como nome e o melhor src disponível como thumbnail.
+    """
+    soup = _soup(html)
+    out: List[Dict[str, Optional[str]]] = []
+    seen_thumbs = set()
+
+    for img in soup.find_all("img"):
+        thumb = (
+            img.get("src")
+            or img.get("data-src")
+            or img.get("data-lazy-src")
+            or img.get("data-original")
+        )
+        srcset = img.get("srcset") or img.get("data-srcset")
+        if not thumb and srcset:
+            thumb = srcset.split(",")[0].strip().split(" ")[0]
+        if not thumb:
+            continue
+        # ignora ícones/logos pequenos por heurística de nome
+        low = thumb.lower()
+        if any(x in low for x in ("logo", "icon", "avatar", "sprite", ".svg")):
+            continue
+        thumb_abs = urljoin(base_url, thumb)
+        if thumb_abs in seen_thumbs:
+            continue
+
+        anchor = img.find_parent("a", href=True)
+        link = urljoin(base_url, anchor["href"]) if anchor else None
+        name = (
+            (img.get("alt") or "").strip()
+            or (img.get("title") or "").strip()
+            or (anchor.get("title") if anchor else "") or ""
+        ).strip()
+        if not name and anchor:
+            name = anchor.get_text(strip=True)[:80]
+
+        seen_thumbs.add(thumb_abs)
+        out.append({"name": name or None, "url": link, "thumbnail": thumb_abs})
+        if len(out) >= limit:
+            break
+    return out
+
+
+def same_host(url: str, host: str) -> bool:
+    try:
+        return urlparse(url).netloc.endswith(host)
+    except Exception:
+        return False

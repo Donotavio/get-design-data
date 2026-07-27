@@ -1,0 +1,3907 @@
+{
+  "$schema": "gdd-tokens/1",
+  "source": "paste",
+  "name": "Twilio Paste",
+  "license": "MIT",
+  "package": "@twilio-paste/design-tokens@10.15.0",
+  "format": "js",
+  "tokens": {
+    "borderRadius0": {
+      "$type": "string",
+      "$value": "0"
+    },
+    "borderRadius10": {
+      "$type": "dimension",
+      "$value": "2px"
+    },
+    "borderRadius20": {
+      "$type": "dimension",
+      "$value": "4px"
+    },
+    "borderRadius30": {
+      "$type": "dimension",
+      "$value": "8px"
+    },
+    "borderRadius40": {
+      "$type": "dimension",
+      "$value": "12px"
+    },
+    "borderRadius50": {
+      "$type": "dimension",
+      "$value": "16px"
+    },
+    "borderRadius60": {
+      "$type": "dimension",
+      "$value": "20px"
+    },
+    "borderRadius70": {
+      "$type": "dimension",
+      "$value": "24px"
+    },
+    "borderRadius80": {
+      "$type": "dimension",
+      "$value": "28px"
+    },
+    "borderRadius90": {
+      "$type": "dimension",
+      "$value": "32px"
+    },
+    "borderRadiusCircle": {
+      "$type": "dimension",
+      "$value": "50%"
+    },
+    "borderRadiusPill": {
+      "$type": "dimension",
+      "$value": "100px"
+    },
+    "borderWidth0": {
+      "$type": "string",
+      "$value": "0"
+    },
+    "borderWidth10": {
+      "$type": "dimension",
+      "$value": "1px"
+    },
+    "borderWidth20": {
+      "$type": "dimension",
+      "$value": "2px"
+    },
+    "borderWidth30": {
+      "$type": "dimension",
+      "$value": "4px"
+    },
+    "borderWidth40": {
+      "$type": "dimension",
+      "$value": "8px"
+    },
+    "colorBackground": {
+      "$type": "color",
+      "$value": "rgb(244, 244, 246)"
+    },
+    "colorBackgroundAvailable": {
+      "$type": "color",
+      "$value": "rgb(20, 176, 83)"
+    },
+    "colorBackgroundBody": {
+      "$type": "color",
+      "$value": "rgb(255, 255, 255)"
+    },
+    "colorBackgroundBodyElevation": {
+      "$type": "color",
+      "$value": "rgb(249, 249, 250)"
+    },
+    "colorBackgroundBodyElevationPrimary": {
+      "$type": "color",
+      "$value": "rgb(244, 249, 255)"
+    },
+    "colorBackgroundBodyInverse": {
+      "$type": "color",
+      "$value": "rgb(18, 28, 45)"
+    },
+    "colorBackgroundBrand": {
+      "$type": "color",
+      "$value": "rgb(0, 20, 137)"
+    },
+    "colorBackgroundBrand10": {
+      "$type": "color",
+      "$value": "rgb(242, 190, 90)"
+    },
+    "colorBackgroundBrand20": {
+      "$type": "color",
+      "$value": "rgb(81, 169, 227)"
+    },
+    "colorBackgroundBrand30": {
+      "$type": "color",
+      "$value": "rgb(106, 221, 178)"
+    },
+    "colorBackgroundBrandHighlight": {
+      "$type": "color",
+      "$value": "rgb(242, 47, 70)"
+    },
+    "colorBackgroundBrandHighlightWeakest": {
+      "$type": "color",
+      "$value": "rgba(242, 47, 70, 0.1)"
+    },
+    "colorBackgroundBrandStrong": {
+      "$type": "color",
+      "$value": "rgb(3, 11, 93)"
+    },
+    "colorBackgroundBrandStronger": {
+      "$type": "color",
+      "$value": "rgb(6, 3, 58)"
+    },
+    "colorBackgroundBusy": {
+      "$type": "color",
+      "$value": "rgb(244, 124, 34)"
+    },
+    "colorBackgroundDecorative10Weakest": {
+      "$type": "color",
+      "$value": "rgb(244, 244, 246)"
+    },
+    "colorBackgroundDecorative20Weakest": {
+      "$type": "color",
+      "$value": "rgb(235, 244, 255)"
+    },
+    "colorBackgroundDecorative30Weakest": {
+      "$type": "color",
+      "$value": "rgb(237, 253, 243)"
+    },
+    "colorBackgroundDecorative40Weakest": {
+      "$type": "color",
+      "$value": "rgb(245, 240, 252)"
+    },
+    "colorBackgroundDestructive": {
+      "$type": "color",
+      "$value": "rgb(219, 19, 42)"
+    },
+    "colorBackgroundDestructiveStrong": {
+      "$type": "color",
+      "$value": "rgb(117, 12, 12)"
+    },
+    "colorBackgroundDestructiveStronger": {
+      "$type": "color",
+      "$value": "rgb(74, 11, 11)"
+    },
+    "colorBackgroundDestructiveStrongest": {
+      "$type": "color",
+      "$value": "rgb(49, 12, 12)"
+    },
+    "colorBackgroundDestructiveWeak": {
+      "$type": "color",
+      "$value": "rgb(246, 177, 177)"
+    },
+    "colorBackgroundDestructiveWeaker": {
+      "$type": "color",
+      "$value": "rgb(252, 207, 207)"
+    },
+    "colorBackgroundDestructiveWeakest": {
+      "$type": "color",
+      "$value": "rgb(254, 245, 245)"
+    },
+    "colorBackgroundElevation": {
+      "$type": "color",
+      "$value": "rgb(237, 238, 242)"
+    },
+    "colorBackgroundError": {
+      "$type": "color",
+      "$value": "rgb(219, 19, 42)"
+    },
+    "colorBackgroundErrorStrong": {
+      "$type": "color",
+      "$value": "rgb(117, 12, 12)"
+    },
+    "colorBackgroundErrorStronger": {
+      "$type": "color",
+      "$value": "rgb(74, 11, 11)"
+    },
+    "colorBackgroundErrorStrongest": {
+      "$type": "color",
+      "$value": "rgb(49, 12, 12)"
+    },
+    "colorBackgroundErrorWeakest": {
+      "$type": "color",
+      "$value": "rgb(254, 245, 245)"
+    },
+    "colorBackgroundInverse": {
+      "$type": "color",
+      "$value": "rgb(31, 48, 76)"
+    },
+    "colorBackgroundInverseElevation": {
+      "$type": "color",
+      "$value": "rgb(37, 57, 91)"
+    },
+    "colorBackgroundInverseStrong": {
+      "$type": "color",
+      "$value": "rgb(57, 71, 98)"
+    },
+    "colorBackgroundInverseStrongElevation": {
+      "$type": "color",
+      "$value": "rgb(37, 57, 91)"
+    },
+    "colorBackgroundInverseStronger": {
+      "$type": "color",
+      "$value": "rgb(57, 71, 98)"
+    },
+    "colorBackgroundInverseStrongerElevation": {
+      "$type": "color",
+      "$value": "rgb(64, 79, 110)"
+    },
+    "colorBackgroundInverseStrongest": {
+      "$type": "color",
+      "$value": "rgb(255, 255, 255)"
+    },
+    "colorBackgroundInverseWeakElevation": {
+      "$type": "color",
+      "$value": "rgb(37, 57, 91)"
+    },
+    "colorBackgroundNeutralWeakest": {
+      "$type": "color",
+      "$value": "rgb(235, 244, 255)"
+    },
+    "colorBackgroundNew": {
+      "$type": "color",
+      "$value": "rgb(245, 240, 252)"
+    },
+    "colorBackgroundNewWeakest": {
+      "$type": "color",
+      "$value": "rgb(250, 247, 253)"
+    },
+    "colorBackgroundNotification": {
+      "$type": "color",
+      "$value": "rgb(219, 19, 42)"
+    },
+    "colorBackgroundOffline": {
+      "$type": "color",
+      "$value": "rgb(139, 147, 170)"
+    },
+    "colorBackgroundOverlay": {
+      "$type": "color",
+      "$value": "rgba(6, 3, 58, 0.4)"
+    },
+    "colorBackgroundPrimary": {
+      "$type": "color",
+      "$value": "rgb(2, 99, 224)"
+    },
+    "colorBackgroundPrimaryStrong": {
+      "$type": "color",
+      "$value": "rgb(0, 20, 137)"
+    },
+    "colorBackgroundPrimaryStronger": {
+      "$type": "color",
+      "$value": "rgb(3, 11, 93)"
+    },
+    "colorBackgroundPrimaryStrongest": {
+      "$type": "color",
+      "$value": "rgb(6, 3, 58)"
+    },
+    "colorBackgroundPrimaryWeak": {
+      "$type": "color",
+      "$value": "rgb(153, 205, 255)"
+    },
+    "colorBackgroundPrimaryWeaker": {
+      "$type": "color",
+      "$value": "rgb(204, 228, 255)"
+    },
+    "colorBackgroundPrimaryWeakest": {
+      "$type": "color",
+      "$value": "rgb(235, 244, 255)"
+    },
+    "colorBackgroundRequired": {
+      "$type": "color",
+      "$value": "rgb(236, 91, 91)"
+    },
+    "colorBackgroundRowStriped": {
+      "$type": "color",
+      "$value": "rgb(244, 244, 246)"
+    },
+    "colorBackgroundStrong": {
+      "$type": "color",
+      "$value": "rgb(225, 227, 234)"
+    },
+    "colorBackgroundStrongElevation": {
+      "$type": "color",
+      "$value": "rgb(225, 227, 234)"
+    },
+    "colorBackgroundStronger": {
+      "$type": "color",
+      "$value": "rgb(136, 145, 170)"
+    },
+    "colorBackgroundStrongest": {
+      "$type": "color",
+      "$value": "rgb(75, 86, 113)"
+    },
+    "colorBackgroundSubaccount": {
+      "$type": "color",
+      "$value": "rgb(255, 251, 234)"
+    },
+    "colorBackgroundSuccess": {
+      "$type": "color",
+      "$value": "rgb(20, 176, 83)"
+    },
+    "colorBackgroundSuccessWeakest": {
+      "$type": "color",
+      "$value": "rgb(237, 253, 243)"
+    },
+    "colorBackgroundTrial": {
+      "$type": "color",
+      "$value": "rgb(209, 250, 224)"
+    },
+    "colorBackgroundUnavailable": {
+      "$type": "color",
+      "$value": "rgb(219, 19, 42)"
+    },
+    "colorBackgroundUser": {
+      "$type": "color",
+      "$value": "rgb(200, 175, 240)"
+    },
+    "colorBackgroundWarning": {
+      "$type": "color",
+      "$value": "rgb(244, 124, 34)"
+    },
+    "colorBackgroundWarningWeakest": {
+      "$type": "color",
+      "$value": "rgb(254, 245, 238)"
+    },
+    "colorBackgroundWeak": {
+      "$type": "color",
+      "$value": "rgb(249, 249, 250)"
+    },
+    "colorBackgroundWeakElevation": {
+      "$type": "color",
+      "$value": "rgb(249, 249, 250)"
+    },
+    "colorBackgroundWeaker": {
+      "$type": "color",
+      "$value": "rgb(255, 255, 255)"
+    },
+    "colorBackgroundWeakerElevation": {
+      "$type": "color",
+      "$value": "rgb(249, 249, 250)"
+    },
+    "colorBackgroundWeakest": {
+      "$type": "color",
+      "$value": "rgb(255, 255, 255)"
+    },
+    "colorBorder": {
+      "$type": "color",
+      "$value": "rgb(139, 147, 170)"
+    },
+    "colorBorderDecorative10Weaker": {
+      "$type": "color",
+      "$value": "rgb(225, 227, 234)"
+    },
+    "colorBorderDecorative20Weaker": {
+      "$type": "color",
+      "$value": "rgb(204, 228, 255)"
+    },
+    "colorBorderDecorative30Weaker": {
+      "$type": "color",
+      "$value": "rgb(209, 250, 224)"
+    },
+    "colorBorderDecorative40Weaker": {
+      "$type": "color",
+      "$value": "rgb(231, 220, 250)"
+    },
+    "colorBorderDestructive": {
+      "$type": "color",
+      "$value": "rgb(219, 19, 42)"
+    },
+    "colorBorderDestructiveStrong": {
+      "$type": "color",
+      "$value": "rgb(117, 12, 12)"
+    },
+    "colorBorderDestructiveStronger": {
+      "$type": "color",
+      "$value": "rgb(74, 11, 11)"
+    },
+    "colorBorderDestructiveStrongest": {
+      "$type": "color",
+      "$value": "rgb(49, 12, 12)"
+    },
+    "colorBorderDestructiveWeak": {
+      "$type": "color",
+      "$value": "rgb(246, 177, 177)"
+    },
+    "colorBorderDestructiveWeaker": {
+      "$type": "color",
+      "$value": "rgb(252, 207, 207)"
+    },
+    "colorBorderDestructiveWeakest": {
+      "$type": "color",
+      "$value": "rgb(254, 236, 236)"
+    },
+    "colorBorderError": {
+      "$type": "color",
+      "$value": "rgb(219, 19, 42)"
+    },
+    "colorBorderErrorStrong": {
+      "$type": "color",
+      "$value": "rgb(117, 12, 12)"
+    },
+    "colorBorderErrorStronger": {
+      "$type": "color",
+      "$value": "rgb(74, 11, 11)"
+    },
+    "colorBorderErrorStrongest": {
+      "$type": "color",
+      "$value": "rgb(49, 12, 12)"
+    },
+    "colorBorderErrorWeak": {
+      "$type": "color",
+      "$value": "rgb(245, 138, 138)"
+    },
+    "colorBorderErrorWeaker": {
+      "$type": "color",
+      "$value": "rgb(252, 207, 207)"
+    },
+    "colorBorderErrorWeakest": {
+      "$type": "color",
+      "$value": "rgb(254, 236, 236)"
+    },
+    "colorBorderInverse": {
+      "$type": "color",
+      "$value": "rgb(136, 145, 170)"
+    },
+    "colorBorderInverseStrong": {
+      "$type": "color",
+      "$value": "rgb(225, 227, 234)"
+    },
+    "colorBorderInverseStronger": {
+      "$type": "color",
+      "$value": "rgb(244, 244, 246)"
+    },
+    "colorBorderInverseStrongest": {
+      "$type": "color",
+      "$value": "rgb(255, 255, 255)"
+    },
+    "colorBorderInverseWeaker": {
+      "$type": "color",
+      "$value": "rgb(57, 71, 98)"
+    },
+    "colorBorderInverseWeakest": {
+      "$type": "color",
+      "$value": "rgb(31, 48, 76)"
+    },
+    "colorBorderNeutral": {
+      "$type": "color",
+      "$value": "rgb(2, 99, 224)"
+    },
+    "colorBorderNeutralWeak": {
+      "$type": "color",
+      "$value": "rgb(102, 179, 255)"
+    },
+    "colorBorderNeutralWeaker": {
+      "$type": "color",
+      "$value": "rgb(204, 228, 255)"
+    },
+    "colorBorderNewWeak": {
+      "$type": "color",
+      "$value": "rgb(166, 127, 227)"
+    },
+    "colorBorderNewWeaker": {
+      "$type": "color",
+      "$value": "rgb(231, 220, 250)"
+    },
+    "colorBorderPrimary": {
+      "$type": "color",
+      "$value": "rgb(2, 99, 224)"
+    },
+    "colorBorderPrimaryStrong": {
+      "$type": "color",
+      "$value": "rgb(0, 20, 137)"
+    },
+    "colorBorderPrimaryStronger": {
+      "$type": "color",
+      "$value": "rgb(3, 11, 93)"
+    },
+    "colorBorderPrimaryStrongest": {
+      "$type": "color",
+      "$value": "rgb(6, 3, 58)"
+    },
+    "colorBorderPrimaryWeak": {
+      "$type": "color",
+      "$value": "rgb(153, 205, 255)"
+    },
+    "colorBorderPrimaryWeaker": {
+      "$type": "color",
+      "$value": "rgb(204, 228, 255)"
+    },
+    "colorBorderPrimaryWeakest": {
+      "$type": "color",
+      "$value": "rgb(235, 244, 255)"
+    },
+    "colorBorderStrong": {
+      "$type": "color",
+      "$value": "rgb(96, 107, 133)"
+    },
+    "colorBorderSuccess": {
+      "$type": "color",
+      "$value": "rgb(20, 176, 83)"
+    },
+    "colorBorderSuccessWeak": {
+      "$type": "color",
+      "$value": "rgb(54, 213, 118)"
+    },
+    "colorBorderSuccessWeaker": {
+      "$type": "color",
+      "$value": "rgb(209, 250, 224)"
+    },
+    "colorBorderSuccessWeakest": {
+      "$type": "color",
+      "$value": "rgb(237, 253, 243)"
+    },
+    "colorBorderUser": {
+      "$type": "color",
+      "$value": "rgb(231, 220, 250)"
+    },
+    "colorBorderWarning": {
+      "$type": "color",
+      "$value": "rgb(244, 124, 34)"
+    },
+    "colorBorderWarningWeak": {
+      "$type": "color",
+      "$value": "rgb(255, 179, 122)"
+    },
+    "colorBorderWarningWeaker": {
+      "$type": "color",
+      "$value": "rgb(253, 220, 196)"
+    },
+    "colorBorderWarningWeakest": {
+      "$type": "color",
+      "$value": "rgb(254, 245, 238)"
+    },
+    "colorBorderWeak": {
+      "$type": "color",
+      "$value": "rgb(202, 205, 216)"
+    },
+    "colorBorderWeaker": {
+      "$type": "color",
+      "$value": "rgb(225, 227, 234)"
+    },
+    "colorBorderWeakest": {
+      "$type": "color",
+      "$value": "rgb(255, 255, 255)"
+    },
+    "colorBrand": {
+      "$type": "color",
+      "$value": "rgb(0, 20, 137)"
+    },
+    "colorBrandHighlight": {
+      "$type": "color",
+      "$value": "rgb(242, 47, 70)"
+    },
+    "colorDataVisualization1": {
+      "$type": "color",
+      "$value": "rgb(0, 20, 137)"
+    },
+    "colorDataVisualization10": {
+      "$type": "color",
+      "$value": "rgb(236, 91, 91)"
+    },
+    "colorDataVisualization2": {
+      "$type": "color",
+      "$value": "rgb(14, 124, 58)"
+    },
+    "colorDataVisualization3": {
+      "$type": "color",
+      "$value": "rgb(13, 58, 31)"
+    },
+    "colorDataVisualization4": {
+      "$type": "color",
+      "$value": "rgb(0, 140, 255)"
+    },
+    "colorDataVisualization5": {
+      "$type": "color",
+      "$value": "rgb(57, 71, 98)"
+    },
+    "colorDataVisualization6": {
+      "$type": "color",
+      "$value": "rgb(166, 127, 227)"
+    },
+    "colorDataVisualization7": {
+      "$type": "color",
+      "$value": "rgb(109, 46, 209)"
+    },
+    "colorDataVisualization8": {
+      "$type": "color",
+      "$value": "rgb(136, 145, 170)"
+    },
+    "colorDataVisualization9": {
+      "$type": "color",
+      "$value": "rgb(117, 12, 12)"
+    },
+    "colorGray0": {
+      "$type": "color",
+      "$value": "rgb(255, 255, 255)"
+    },
+    "colorGray10": {
+      "$type": "color",
+      "$value": "rgb(244, 244, 246)"
+    },
+    "colorGray100": {
+      "$type": "color",
+      "$value": "rgb(18, 28, 45)"
+    },
+    "colorGray20": {
+      "$type": "color",
+      "$value": "rgb(225, 227, 234)"
+    },
+    "colorGray30": {
+      "$type": "color",
+      "$value": "rgb(202, 205, 216)"
+    },
+    "colorGray40": {
+      "$type": "color",
+      "$value": "rgb(139, 147, 170)"
+    },
+    "colorGray50": {
+      "$type": "color",
+      "$value": "rgb(136, 145, 170)"
+    },
+    "colorGray60": {
+      "$type": "color",
+      "$value": "rgb(96, 107, 133)"
+    },
+    "colorGray70": {
+      "$type": "color",
+      "$value": "rgb(75, 86, 113)"
+    },
+    "colorGray80": {
+      "$type": "color",
+      "$value": "rgb(57, 71, 98)"
+    },
+    "colorGray90": {
+      "$type": "color",
+      "$value": "rgb(31, 48, 76)"
+    },
+    "colorScheme": {
+      "$type": "string",
+      "$value": "light"
+    },
+    "colorText": {
+      "$type": "color",
+      "$value": "rgb(18, 28, 45)"
+    },
+    "colorTextBrand": {
+      "$type": "color",
+      "$value": "rgb(18, 28, 45)"
+    },
+    "colorTextBrandHighlight": {
+      "$type": "color",
+      "$value": "rgb(242, 47, 70)"
+    },
+    "colorTextBrandInverse": {
+      "$type": "color",
+      "$value": "rgb(255, 255, 255)"
+    },
+    "colorTextDecorative10": {
+      "$type": "color",
+      "$value": "rgb(96, 107, 133)"
+    },
+    "colorTextDecorative20": {
+      "$type": "color",
+      "$value": "rgb(0, 20, 137)"
+    },
+    "colorTextDecorative30": {
+      "$type": "color",
+      "$value": "rgb(14, 124, 58)"
+    },
+    "colorTextDecorative40": {
+      "$type": "color",
+      "$value": "rgb(109, 46, 209)"
+    },
+    "colorTextDestructive": {
+      "$type": "color",
+      "$value": "rgb(219, 19, 42)"
+    },
+    "colorTextDestructiveStrong": {
+      "$type": "color",
+      "$value": "rgb(173, 17, 17)"
+    },
+    "colorTextDestructiveStronger": {
+      "$type": "color",
+      "$value": "rgb(74, 11, 11)"
+    },
+    "colorTextDestructiveStrongest": {
+      "$type": "color",
+      "$value": "rgb(49, 12, 12)"
+    },
+    "colorTextDestructiveWeak": {
+      "$type": "color",
+      "$value": "rgb(246, 177, 177)"
+    },
+    "colorTextError": {
+      "$type": "color",
+      "$value": "rgb(219, 19, 42)"
+    },
+    "colorTextErrorStrong": {
+      "$type": "color",
+      "$value": "rgb(173, 17, 17)"
+    },
+    "colorTextErrorStronger": {
+      "$type": "color",
+      "$value": "rgb(74, 11, 11)"
+    },
+    "colorTextErrorStrongest": {
+      "$type": "color",
+      "$value": "rgb(49, 12, 12)"
+    },
+    "colorTextErrorWeak": {
+      "$type": "color",
+      "$value": "rgb(236, 91, 91)"
+    },
+    "colorTextIcon": {
+      "$type": "color",
+      "$value": "rgb(96, 107, 133)"
+    },
+    "colorTextIconAvailable": {
+      "$type": "color",
+      "$value": "rgb(14, 124, 58)"
+    },
+    "colorTextIconBrandHighlight": {
+      "$type": "color",
+      "$value": "rgb(242, 47, 70)"
+    },
+    "colorTextIconBrandInverse": {
+      "$type": "color",
+      "$value": "rgb(255, 255, 255)"
+    },
+    "colorTextIconBusy": {
+      "$type": "color",
+      "$value": "rgb(227, 106, 25)"
+    },
+    "colorTextIconError": {
+      "$type": "color",
+      "$value": "rgb(219, 19, 42)"
+    },
+    "colorTextIconInverse": {
+      "$type": "color",
+      "$value": "rgb(136, 145, 170)"
+    },
+    "colorTextIconNeutral": {
+      "$type": "color",
+      "$value": "rgb(0, 20, 137)"
+    },
+    "colorTextIconNew": {
+      "$type": "color",
+      "$value": "rgb(109, 46, 209)"
+    },
+    "colorTextIconNotification": {
+      "$type": "color",
+      "$value": "rgb(236, 91, 91)"
+    },
+    "colorTextIconOffline": {
+      "$type": "color",
+      "$value": "rgb(96, 107, 133)"
+    },
+    "colorTextIconSuccess": {
+      "$type": "color",
+      "$value": "rgb(14, 124, 58)"
+    },
+    "colorTextIconUnavailable": {
+      "$type": "color",
+      "$value": "rgb(219, 19, 42)"
+    },
+    "colorTextIconWarning": {
+      "$type": "color",
+      "$value": "rgb(227, 106, 25)"
+    },
+    "colorTextInverse": {
+      "$type": "color",
+      "$value": "rgb(255, 255, 255)"
+    },
+    "colorTextInverseNew": {
+      "$type": "color",
+      "$value": "rgb(200, 175, 240)"
+    },
+    "colorTextInverseWeak": {
+      "$type": "color",
+      "$value": "rgb(202, 205, 216)"
+    },
+    "colorTextInverseWeaker": {
+      "$type": "color",
+      "$value": "rgb(136, 145, 170)"
+    },
+    "colorTextInverseWeakest": {
+      "$type": "color",
+      "$value": "rgb(75, 86, 113)"
+    },
+    "colorTextLink": {
+      "$type": "color",
+      "$value": "rgb(2, 99, 224)"
+    },
+    "colorTextLinkDestructive": {
+      "$type": "color",
+      "$value": "rgb(219, 19, 42)"
+    },
+    "colorTextLinkDestructiveStrong": {
+      "$type": "color",
+      "$value": "rgb(173, 17, 17)"
+    },
+    "colorTextLinkDestructiveStronger": {
+      "$type": "color",
+      "$value": "rgb(74, 11, 11)"
+    },
+    "colorTextLinkDestructiveStrongest": {
+      "$type": "color",
+      "$value": "rgb(49, 12, 12)"
+    },
+    "colorTextLinkDestructiveWeak": {
+      "$type": "color",
+      "$value": "rgb(246, 177, 177)"
+    },
+    "colorTextLinkStrong": {
+      "$type": "color",
+      "$value": "rgb(0, 20, 137)"
+    },
+    "colorTextLinkStronger": {
+      "$type": "color",
+      "$value": "rgb(3, 11, 93)"
+    },
+    "colorTextLinkStrongest": {
+      "$type": "color",
+      "$value": "rgb(6, 3, 58)"
+    },
+    "colorTextLinkWeak": {
+      "$type": "color",
+      "$value": "rgb(153, 205, 255)"
+    },
+    "colorTextNeutral": {
+      "$type": "color",
+      "$value": "rgb(0, 20, 137)"
+    },
+    "colorTextNew": {
+      "$type": "color",
+      "$value": "rgb(109, 46, 209)"
+    },
+    "colorTextPrimary": {
+      "$type": "color",
+      "$value": "rgb(2, 99, 224)"
+    },
+    "colorTextPrimaryStrong": {
+      "$type": "color",
+      "$value": "rgb(0, 20, 137)"
+    },
+    "colorTextPrimaryStronger": {
+      "$type": "color",
+      "$value": "rgb(3, 11, 93)"
+    },
+    "colorTextPrimaryStrongest": {
+      "$type": "color",
+      "$value": "rgb(6, 3, 58)"
+    },
+    "colorTextPrimaryWeak": {
+      "$type": "color",
+      "$value": "rgb(153, 205, 255)"
+    },
+    "colorTextSubaccount": {
+      "$type": "color",
+      "$value": "rgb(84, 51, 8)"
+    },
+    "colorTextSuccess": {
+      "$type": "color",
+      "$value": "rgb(14, 124, 58)"
+    },
+    "colorTextUser": {
+      "$type": "color",
+      "$value": "rgb(18, 28, 45)"
+    },
+    "colorTextWarning": {
+      "$type": "color",
+      "$value": "rgb(141, 49, 24)"
+    },
+    "colorTextWarningStrong": {
+      "$type": "color",
+      "$value": "rgb(141, 49, 24)"
+    },
+    "colorTextWeak": {
+      "$type": "color",
+      "$value": "rgb(96, 107, 133)"
+    },
+    "colorTextWeaker": {
+      "$type": "color",
+      "$value": "rgb(139, 147, 170)"
+    },
+    "colorTextWeakest": {
+      "$type": "color",
+      "$value": "rgb(255, 255, 255)"
+    },
+    "fontFamilyCode": {
+      "$type": "string",
+      "$value": "'TwilioSansMono', Courier, monospace"
+    },
+    "fontFamilyDisplay": {
+      "$type": "string",
+      "$value": "'Inter var experimental', 'Inter var', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif"
+    },
+    "fontFamilyText": {
+      "$type": "string",
+      "$value": "'Inter var experimental', 'Inter var', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif"
+    },
+    "fontFamilyTextChineseSimplified": {
+      "$type": "string",
+      "$value": "'Inter var experimental', 'Inter var', 'Microsoft YaHei New', 微软雅黑, 'Microsoft Yahei', 'Microsoft JhengHei', 宋体, SimSun, sans-serif"
+    },
+    "fontFamilyTextChineseTraditional": {
+      "$type": "string",
+      "$value": "'Inter var experimental', 'Inter var', 'Microsoft JhengHei', 微軟正黑體, 'Microsoft JhengHei UI', 'Microsoft YaHei', 微軟雅黑, 宋体, SimSun, sans-serif"
+    },
+    "fontFamilyTextJapanese": {
+      "$type": "string",
+      "$value": "'Inter var experimental', 'Inter var', Hiragino Sans, 'ヒラギノ角ゴ ProN W3', 'Hiragino Kaku Gothic ProN', 'メイリオ', Meiryo, Osaka, 'MS PGothic', sans-serif"
+    },
+    "fontFamilyTextKorean": {
+      "$type": "string",
+      "$value": "'Inter var experimental', 'Inter var', 'Microsoft JhengHei', 微軟正黑體, 'Microsoft JhengHei UI', 'Microsoft YaHei', 微軟雅黑, 宋体, SimSun, sans-serif"
+    },
+    "fontSize10": {
+      "$type": "dimension",
+      "$value": "0.625rem"
+    },
+    "fontSize100": {
+      "$type": "dimension",
+      "$value": "2.5rem"
+    },
+    "fontSize110": {
+      "$type": "dimension",
+      "$value": "3rem"
+    },
+    "fontSize20": {
+      "$type": "dimension",
+      "$value": "0.75rem"
+    },
+    "fontSize30": {
+      "$type": "dimension",
+      "$value": "0.875rem"
+    },
+    "fontSize40": {
+      "$type": "dimension",
+      "$value": "1rem"
+    },
+    "fontSize50": {
+      "$type": "dimension",
+      "$value": "1.125rem"
+    },
+    "fontSize60": {
+      "$type": "dimension",
+      "$value": "1.25rem"
+    },
+    "fontSize70": {
+      "$type": "dimension",
+      "$value": "1.5rem"
+    },
+    "fontSize80": {
+      "$type": "dimension",
+      "$value": "1.75rem"
+    },
+    "fontSize90": {
+      "$type": "dimension",
+      "$value": "2rem"
+    },
+    "fontSizeBase": {
+      "$type": "dimension",
+      "$value": "100%"
+    },
+    "fontSizeDisplay10": {
+      "$type": "dimension",
+      "$value": "2rem"
+    },
+    "fontSizeDisplay20": {
+      "$type": "dimension",
+      "$value": "3rem"
+    },
+    "fontSizeDisplay30": {
+      "$type": "dimension",
+      "$value": "4rem"
+    },
+    "fontWeightBold": {
+      "$type": "string",
+      "$value": "700"
+    },
+    "fontWeightExtrabold": {
+      "$type": "string",
+      "$value": "800"
+    },
+    "fontWeightLight": {
+      "$type": "string",
+      "$value": "400"
+    },
+    "fontWeightMedium": {
+      "$type": "string",
+      "$value": "500"
+    },
+    "fontWeightNormal": {
+      "$type": "string",
+      "$value": "400"
+    },
+    "fontWeightSemibold": {
+      "$type": "string",
+      "$value": "600"
+    },
+    "lineHeight0": {
+      "$type": "string",
+      "$value": "0"
+    },
+    "lineHeight05": {
+      "$type": "dimension",
+      "$value": "0.75rem"
+    },
+    "lineHeight10": {
+      "$type": "dimension",
+      "$value": "1rem"
+    },
+    "lineHeight100": {
+      "$type": "dimension",
+      "$value": "3.25rem"
+    },
+    "lineHeight110": {
+      "$type": "dimension",
+      "$value": "4rem"
+    },
+    "lineHeight20": {
+      "$type": "dimension",
+      "$value": "1.25rem"
+    },
+    "lineHeight30": {
+      "$type": "dimension",
+      "$value": "1.25rem"
+    },
+    "lineHeight40": {
+      "$type": "dimension",
+      "$value": "1.5rem"
+    },
+    "lineHeight50": {
+      "$type": "dimension",
+      "$value": "1.75rem"
+    },
+    "lineHeight60": {
+      "$type": "dimension",
+      "$value": "1.75rem"
+    },
+    "lineHeight70": {
+      "$type": "dimension",
+      "$value": "2rem"
+    },
+    "lineHeight80": {
+      "$type": "dimension",
+      "$value": "2.5rem"
+    },
+    "lineHeight90": {
+      "$type": "dimension",
+      "$value": "2.5rem"
+    },
+    "lineHeightDisplay10": {
+      "$type": "dimension",
+      "$value": "2.5rem"
+    },
+    "lineHeightDisplay20": {
+      "$type": "dimension",
+      "$value": "3.75rem"
+    },
+    "lineHeightDisplay30": {
+      "$type": "dimension",
+      "$value": "5rem"
+    },
+    "shadow": {
+      "$type": "string",
+      "$value": "0 4px 16px 0 rgba(18, 28, 45, 0.2)"
+    },
+    "shadowBorder": {
+      "$type": "string",
+      "$value": "0 0 0 1px #8B93AA"
+    },
+    "shadowBorderBottom": {
+      "$type": "string",
+      "$value": "0 1px 0 0 #8B93AA"
+    },
+    "shadowBorderBottomBrand10Strong": {
+      "$type": "string",
+      "$value": "0 1px 0 #855c15"
+    },
+    "shadowBorderBottomBrand20Strong": {
+      "$type": "string",
+      "$value": "0 1px 0 #043cb5"
+    },
+    "shadowBorderBottomBrand30Strong": {
+      "$type": "string",
+      "$value": "0 1px 0 #0e7c3a"
+    },
+    "shadowBorderBottomDecorative10Weaker": {
+      "$type": "string",
+      "$value": "0 1px 0 #e1e3ea"
+    },
+    "shadowBorderBottomDecorative20Weaker": {
+      "$type": "string",
+      "$value": "0 1px 0 #cce4ff"
+    },
+    "shadowBorderBottomDecorative30Weaker": {
+      "$type": "string",
+      "$value": "0 1px 0 #d1fae0"
+    },
+    "shadowBorderBottomDecorative40Weaker": {
+      "$type": "string",
+      "$value": "0 1px 0 #e7dcfa"
+    },
+    "shadowBorderBottomErrorWeaker": {
+      "$type": "string",
+      "$value": "0 1px 0 #fccfcf"
+    },
+    "shadowBorderBottomInverseNewWeaker": {
+      "$type": "string",
+      "$value": "0 1px 0 #5817bd"
+    },
+    "shadowBorderBottomInverseWeaker": {
+      "$type": "string",
+      "$value": "0 1px 0 #394762"
+    },
+    "shadowBorderBottomInverseWeakerInset": {
+      "$type": "string",
+      "$value": "inset 0 -1px 0 0 #394762"
+    },
+    "shadowBorderBottomNeutralWeaker": {
+      "$type": "string",
+      "$value": "0 1px 0 #cce4ff"
+    },
+    "shadowBorderBottomNewWeaker": {
+      "$type": "string",
+      "$value": "0 1px 0 #e7dcfa"
+    },
+    "shadowBorderBottomNotificationStronger": {
+      "$type": "string",
+      "$value": "0 1px 0 #4a0b0b"
+    },
+    "shadowBorderBottomPrimary": {
+      "$type": "string",
+      "$value": "0 1px 0 #006dfa"
+    },
+    "shadowBorderBottomSubaccount": {
+      "$type": "string",
+      "$value": "0 1px 0 #ffdd35"
+    },
+    "shadowBorderBottomSuccessWeaker": {
+      "$type": "string",
+      "$value": "0 1px 0 #d1fae0"
+    },
+    "shadowBorderBottomWarningWeaker": {
+      "$type": "string",
+      "$value": "0 1px 0 #fddcc4"
+    },
+    "shadowBorderBottomWeak": {
+      "$type": "string",
+      "$value": "0 1px 0 #cacdd8"
+    },
+    "shadowBorderBottomWeakInset": {
+      "$type": "string",
+      "$value": "inset 0 -1px 0 0 #cacdd8"
+    },
+    "shadowBorderBrand10": {
+      "$type": "string",
+      "$value": "saffron"
+    },
+    "shadowBorderBrand20": {
+      "$type": "string",
+      "$value": "sky"
+    },
+    "shadowBorderBrand30": {
+      "$type": "string",
+      "$value": "mint"
+    },
+    "shadowBorderDecorative10Weaker": {
+      "$type": "string",
+      "$value": "0 0 0 1px #e1e3ea"
+    },
+    "shadowBorderDecorative20Weaker": {
+      "$type": "string",
+      "$value": "0 0 0 1px #cce4ff"
+    },
+    "shadowBorderDecorative30Weaker": {
+      "$type": "string",
+      "$value": "0 0 0 1px #d1fae0"
+    },
+    "shadowBorderDecorative40Weaker": {
+      "$type": "string",
+      "$value": "0 0 0 1px #e7dcfa"
+    },
+    "shadowBorderDestructive": {
+      "$type": "string",
+      "$value": "0 0 0 1px #DB132A"
+    },
+    "shadowBorderDestructiveStrong": {
+      "$type": "string",
+      "$value": "0 0 0 1px #750c0c"
+    },
+    "shadowBorderDestructiveStronger": {
+      "$type": "string",
+      "$value": "0 0 0 1px #4a0b0b"
+    },
+    "shadowBorderDestructiveStrongest": {
+      "$type": "string",
+      "$value": "0 0 0 1px #310c0c"
+    },
+    "shadowBorderDestructiveWeak": {
+      "$type": "string",
+      "$value": "0 0 0 1px #f6b1b1"
+    },
+    "shadowBorderDestructiveWeaker": {
+      "$type": "string",
+      "$value": "0 0 0 1px #fccfcf"
+    },
+    "shadowBorderError": {
+      "$type": "string",
+      "$value": "0 0 0 1px #DB132A"
+    },
+    "shadowBorderErrorStrong": {
+      "$type": "string",
+      "$value": "0 0 0 1px #750c0c"
+    },
+    "shadowBorderErrorStronger": {
+      "$type": "string",
+      "$value": "0 0 0 1px #4a0b0b"
+    },
+    "shadowBorderErrorStrongest": {
+      "$type": "string",
+      "$value": "0 0 0 1px #310c0c"
+    },
+    "shadowBorderErrorWeak": {
+      "$type": "string",
+      "$value": "0 0 0 1px #EC5B5B"
+    },
+    "shadowBorderErrorWeaker": {
+      "$type": "string",
+      "$value": "0 0 0 1px #fccfcf"
+    },
+    "shadowBorderInverse": {
+      "$type": "string",
+      "$value": "0 0 0 1px #8891aa"
+    },
+    "shadowBorderInverseNewWeaker": {
+      "$type": "string",
+      "$value": "0 0 0 1px #5817bd"
+    },
+    "shadowBorderInverseStrong": {
+      "$type": "string",
+      "$value": "0 0 0 1px #e1e3ea"
+    },
+    "shadowBorderInverseStronger": {
+      "$type": "string",
+      "$value": "0 0 0 1px #f4f4f6"
+    },
+    "shadowBorderInverseStrongest": {
+      "$type": "string",
+      "$value": "0 0 0 1px #ffffff"
+    },
+    "shadowBorderInverseWeaker": {
+      "$type": "string",
+      "$value": "0 0 0 1px #394762"
+    },
+    "shadowBorderInverseWeakest": {
+      "$type": "string",
+      "$value": "0 0 0 1px #1f304c"
+    },
+    "shadowBorderNeutralWeaker": {
+      "$type": "string",
+      "$value": "0 0 0 1px #cce4ff"
+    },
+    "shadowBorderNewWeaker": {
+      "$type": "string",
+      "$value": "0 0 0 1px #e7dcfa"
+    },
+    "shadowBorderNotification": {
+      "$type": "string",
+      "$value": "0 1px 0 #DB132A"
+    },
+    "shadowBorderPrimary": {
+      "$type": "string",
+      "$value": "0 0 0 1px #0263e0"
+    },
+    "shadowBorderPrimaryStrong": {
+      "$type": "string",
+      "$value": "0 0 0 1px #001489"
+    },
+    "shadowBorderPrimaryStronger": {
+      "$type": "string",
+      "$value": "0 0 0 1px #030b5d"
+    },
+    "shadowBorderPrimaryStrongest": {
+      "$type": "string",
+      "$value": "0 0 0 1px #06033a"
+    },
+    "shadowBorderPrimaryWeak": {
+      "$type": "string",
+      "$value": "0 0 0 1px #99cdff"
+    },
+    "shadowBorderPrimaryWeaker": {
+      "$type": "string",
+      "$value": "0 0 0 1px #cce4ff"
+    },
+    "shadowBorderRightInverseStrong": {
+      "$type": "string",
+      "$value": "1px 0 #e1e3ea"
+    },
+    "shadowBorderStrong": {
+      "$type": "string",
+      "$value": "0 0 0 1px #606b85"
+    },
+    "shadowBorderSubaccount": {
+      "$type": "string",
+      "$value": "0 0 0 1px #fff1b3"
+    },
+    "shadowBorderSuccessWeaker": {
+      "$type": "string",
+      "$value": "0 0 0 1px #d1fae0"
+    },
+    "shadowBorderTopInverseStrongest": {
+      "$type": "string",
+      "$value": "0 -1px 0 #cce4ff"
+    },
+    "shadowBorderTopPrimary": {
+      "$type": "string",
+      "$value": "0 -1px 0 #006dfa"
+    },
+    "shadowBorderTopPrimaryStrongest": {
+      "$type": "string",
+      "$value": "0 -1px 0 #030b5d"
+    },
+    "shadowBorderUser": {
+      "$type": "string",
+      "$value": "0 0 0 1px #8c5bd8"
+    },
+    "shadowBorderWarningWeaker": {
+      "$type": "string",
+      "$value": "0 0 0 1px #fddcc4"
+    },
+    "shadowBorderWeak": {
+      "$type": "string",
+      "$value": "0 0 0 1px #cacdd8"
+    },
+    "shadowBorderWeaker": {
+      "$type": "string",
+      "$value": "0 0 0 1px #e1e3ea"
+    },
+    "shadowCard": {
+      "$type": "string",
+      "$value": "0 2px 8px 0 rgba(18, 28, 45, 0.1)"
+    },
+    "shadowElevation05": {
+      "$type": "string",
+      "$value": "0 0 0 1px #edeef2"
+    },
+    "shadowElevation10": {
+      "$type": "string",
+      "$value": "0 -1px 0 0 #f4f4f6, 0 3px 4px 0 rgba(15, 22, 33, 0.1)"
+    },
+    "shadowElevation20": {
+      "$type": "string",
+      "$value": "0 6px 8px 0 rgba(15, 22, 33, 0.1), 16px 16px 32px 0 rgba(15, 22, 33, 0.05)"
+    },
+    "shadowElevationBottom05": {
+      "$type": "string",
+      "$value": "0 1px 0 0 #edeef2"
+    },
+    "shadowElevationBottomInverse05": {
+      "$type": "string",
+      "$value": "0 1px 0 0 #1f304c"
+    },
+    "shadowElevationInverse05": {
+      "$type": "string",
+      "$value": "0 0 0 1px #1f304c"
+    },
+    "shadowElevationInverse10": {
+      "$type": "string",
+      "$value": "0 -1px 0 0 #1f304c, 0 3px 4px 0 rgba(0, 0, 0, 0.1)"
+    },
+    "shadowElevationLeft20": {
+      "$type": "string",
+      "$value": "0 0 0 1px #f9f9fa, -4px 0 8px 0 rgba(15, 22, 33, 0.1), -16px 0 32px 0 rgba(15, 22, 33, 0.05)"
+    },
+    "shadowElevationRightInverse05": {
+      "$type": "string",
+      "$value": "1px 0 0 0 #1f304c"
+    },
+    "shadowElevationTop05": {
+      "$type": "string",
+      "$value": "0 -1px 0 0 #edeef2"
+    },
+    "shadowElevationTop20": {
+      "$type": "string",
+      "$value": "0 0 0 1px #f9f9fa, 0 6px 8px 0 rgba(15, 22, 33, 0.1), 16px 16px 32px 0 rgba(15, 22, 33, 0.05)"
+    },
+    "shadowFocus": {
+      "$type": "string",
+      "$value": "0 0 0 4px rgba(2, 99, 224, 0.7)"
+    },
+    "shadowFocusInset": {
+      "$type": "string",
+      "$value": "inset 0 0 0 2px rgba(2, 99, 224, 0.7)"
+    },
+    "shadowFocusInverse": {
+      "$type": "string",
+      "$value": "0 0 0 4px rgba(255, 255, 255, 0.4)"
+    },
+    "shadowFocusInverseInset": {
+      "$type": "string",
+      "$value": "inset 0 0 0 2px rgba(255, 255, 255, 0.4)"
+    },
+    "shadowFocusShadowBorder": {
+      "$type": "string",
+      "$value": "0 0 0 4px rgba(2, 99, 224, 0.7), 0 0 0 1px #8891aa"
+    },
+    "shadowHigh": {
+      "$type": "string",
+      "$value": "0 16px 24px 0 rgba(18, 28, 45, 0.2)"
+    },
+    "shadowLeft": {
+      "$type": "string",
+      "$value": "4px 0 8px -4px rgba(18, 28, 45, 0.2)"
+    },
+    "shadowLeftInverse": {
+      "$type": "string",
+      "$value": "4px 0 8px -4px rgba(0, 0, 0, 0.4)"
+    },
+    "shadowLow": {
+      "$type": "string",
+      "$value": "0 2px 8px 0 rgba(18, 28, 45, 0.1)"
+    },
+    "shadowRight": {
+      "$type": "string",
+      "$value": "-4px 0 8px -4px rgba(18, 28, 45, 0.2)"
+    },
+    "shadowRightInverse": {
+      "$type": "string",
+      "$value": "-4px 0 8px -4px rgba(0, 0, 0, 0.4)"
+    },
+    "size0": {
+      "$type": "string",
+      "$value": "0"
+    },
+    "size10": {
+      "$type": "dimension",
+      "$value": "5.5rem"
+    },
+    "size100": {
+      "$type": "dimension",
+      "$value": "64rem"
+    },
+    "size110": {
+      "$type": "dimension",
+      "$value": "70.5rem"
+    },
+    "size120": {
+      "$type": "dimension",
+      "$value": "77rem"
+    },
+    "size20": {
+      "$type": "dimension",
+      "$value": "12rem"
+    },
+    "size30": {
+      "$type": "dimension",
+      "$value": "18.5rem"
+    },
+    "size40": {
+      "$type": "dimension",
+      "$value": "25rem"
+    },
+    "size50": {
+      "$type": "dimension",
+      "$value": "31.5rem"
+    },
+    "size60": {
+      "$type": "dimension",
+      "$value": "38rem"
+    },
+    "size70": {
+      "$type": "dimension",
+      "$value": "44.5rem"
+    },
+    "size80": {
+      "$type": "dimension",
+      "$value": "51rem"
+    },
+    "size90": {
+      "$type": "dimension",
+      "$value": "57.5rem"
+    },
+    "sizeBase0": {
+      "$type": "string",
+      "$value": "0"
+    },
+    "sizeBase10": {
+      "$type": "dimension",
+      "$value": "0.25rem"
+    },
+    "sizeBase20": {
+      "$type": "dimension",
+      "$value": "0.5rem"
+    },
+    "sizeBase30": {
+      "$type": "dimension",
+      "$value": "0.75rem"
+    },
+    "sizeBase40": {
+      "$type": "dimension",
+      "$value": "1rem"
+    },
+    "sizeBase50": {
+      "$type": "dimension",
+      "$value": "1.25rem"
+    },
+    "sizeBase60": {
+      "$type": "dimension",
+      "$value": "1.5rem"
+    },
+    "sizeBase70": {
+      "$type": "dimension",
+      "$value": "1.75rem"
+    },
+    "sizeBase80": {
+      "$type": "dimension",
+      "$value": "2rem"
+    },
+    "sizeBase90": {
+      "$type": "dimension",
+      "$value": "2.25rem"
+    },
+    "sizeIcon05": {
+      "$type": "dimension",
+      "$value": "0.75rem"
+    },
+    "sizeIcon10": {
+      "$type": "dimension",
+      "$value": "1rem"
+    },
+    "sizeIcon100": {
+      "$type": "dimension",
+      "$value": "3.25rem"
+    },
+    "sizeIcon110": {
+      "$type": "dimension",
+      "$value": "4rem"
+    },
+    "sizeIcon20": {
+      "$type": "dimension",
+      "$value": "1.25rem"
+    },
+    "sizeIcon30": {
+      "$type": "dimension",
+      "$value": "1.25rem"
+    },
+    "sizeIcon40": {
+      "$type": "dimension",
+      "$value": "1.5rem"
+    },
+    "sizeIcon50": {
+      "$type": "dimension",
+      "$value": "1.75rem"
+    },
+    "sizeIcon60": {
+      "$type": "dimension",
+      "$value": "1.75rem"
+    },
+    "sizeIcon70": {
+      "$type": "dimension",
+      "$value": "2rem"
+    },
+    "sizeIcon80": {
+      "$type": "dimension",
+      "$value": "2.5rem"
+    },
+    "sizeIcon90": {
+      "$type": "dimension",
+      "$value": "2.5rem"
+    },
+    "sizeSidebar": {
+      "$type": "dimension",
+      "$value": "15rem"
+    },
+    "sizeSidebarCompact": {
+      "$type": "dimension",
+      "$value": "4.75rem"
+    },
+    "sizeSquare0": {
+      "$type": "string",
+      "$value": "0"
+    },
+    "sizeSquare10": {
+      "$type": "dimension",
+      "$value": "0.125rem"
+    },
+    "sizeSquare100": {
+      "$type": "dimension",
+      "$value": "2.25rem"
+    },
+    "sizeSquare110": {
+      "$type": "dimension",
+      "$value": "2.5rem"
+    },
+    "sizeSquare120": {
+      "$type": "dimension",
+      "$value": "2.75rem"
+    },
+    "sizeSquare130": {
+      "$type": "dimension",
+      "$value": "3rem"
+    },
+    "sizeSquare140": {
+      "$type": "dimension",
+      "$value": "3.25rem"
+    },
+    "sizeSquare150": {
+      "$type": "dimension",
+      "$value": "3.5rem"
+    },
+    "sizeSquare160": {
+      "$type": "dimension",
+      "$value": "3.75rem"
+    },
+    "sizeSquare170": {
+      "$type": "dimension",
+      "$value": "4rem"
+    },
+    "sizeSquare180": {
+      "$type": "dimension",
+      "$value": "4.25rem"
+    },
+    "sizeSquare190": {
+      "$type": "dimension",
+      "$value": "4.5rem"
+    },
+    "sizeSquare20": {
+      "$type": "dimension",
+      "$value": "0.25rem"
+    },
+    "sizeSquare200": {
+      "$type": "dimension",
+      "$value": "4.75rem"
+    },
+    "sizeSquare25": {
+      "$type": "dimension",
+      "$value": "0.375rem"
+    },
+    "sizeSquare30": {
+      "$type": "dimension",
+      "$value": "0.5rem"
+    },
+    "sizeSquare40": {
+      "$type": "dimension",
+      "$value": "0.75rem"
+    },
+    "sizeSquare50": {
+      "$type": "dimension",
+      "$value": "1rem"
+    },
+    "sizeSquare60": {
+      "$type": "dimension",
+      "$value": "1.25rem"
+    },
+    "sizeSquare70": {
+      "$type": "dimension",
+      "$value": "1.5rem"
+    },
+    "sizeSquare80": {
+      "$type": "dimension",
+      "$value": "1.75rem"
+    },
+    "sizeSquare90": {
+      "$type": "dimension",
+      "$value": "2rem"
+    },
+    "sizeTopbar": {
+      "$type": "dimension",
+      "$value": "4.75rem"
+    },
+    "space0": {
+      "$type": "string",
+      "$value": "0"
+    },
+    "space10": {
+      "$type": "dimension",
+      "$value": "0.125rem"
+    },
+    "space100": {
+      "$type": "dimension",
+      "$value": "2.25rem"
+    },
+    "space110": {
+      "$type": "dimension",
+      "$value": "2.5rem"
+    },
+    "space120": {
+      "$type": "dimension",
+      "$value": "2.75rem"
+    },
+    "space130": {
+      "$type": "dimension",
+      "$value": "3rem"
+    },
+    "space140": {
+      "$type": "dimension",
+      "$value": "3.25rem"
+    },
+    "space150": {
+      "$type": "dimension",
+      "$value": "3.5rem"
+    },
+    "space160": {
+      "$type": "dimension",
+      "$value": "3.75rem"
+    },
+    "space170": {
+      "$type": "dimension",
+      "$value": "4rem"
+    },
+    "space180": {
+      "$type": "dimension",
+      "$value": "4.25rem"
+    },
+    "space190": {
+      "$type": "dimension",
+      "$value": "4.5rem"
+    },
+    "space20": {
+      "$type": "dimension",
+      "$value": "0.25rem"
+    },
+    "space200": {
+      "$type": "dimension",
+      "$value": "4.75rem"
+    },
+    "space210": {
+      "$type": "dimension",
+      "$value": "5rem"
+    },
+    "space220": {
+      "$type": "dimension",
+      "$value": "5.25rem"
+    },
+    "space230": {
+      "$type": "dimension",
+      "$value": "5.5rem"
+    },
+    "space240": {
+      "$type": "dimension",
+      "$value": "5.75rem"
+    },
+    "space250": {
+      "$type": "dimension",
+      "$value": "6rem"
+    },
+    "space260": {
+      "$type": "dimension",
+      "$value": "6.25rem"
+    },
+    "space270": {
+      "$type": "dimension",
+      "$value": "6.5rem"
+    },
+    "space280": {
+      "$type": "dimension",
+      "$value": "6.75rem"
+    },
+    "space290": {
+      "$type": "dimension",
+      "$value": "7rem"
+    },
+    "space30": {
+      "$type": "dimension",
+      "$value": "0.5rem"
+    },
+    "space300": {
+      "$type": "dimension",
+      "$value": "7.25rem"
+    },
+    "space310": {
+      "$type": "dimension",
+      "$value": "7.5rem"
+    },
+    "space40": {
+      "$type": "dimension",
+      "$value": "0.75rem"
+    },
+    "space50": {
+      "$type": "dimension",
+      "$value": "1rem"
+    },
+    "space60": {
+      "$type": "dimension",
+      "$value": "1.25rem"
+    },
+    "space70": {
+      "$type": "dimension",
+      "$value": "1.5rem"
+    },
+    "space80": {
+      "$type": "dimension",
+      "$value": "1.75rem"
+    },
+    "space90": {
+      "$type": "dimension",
+      "$value": "2rem"
+    },
+    "spaceNegative10": {
+      "$type": "dimension",
+      "$value": "-0.125rem"
+    },
+    "spaceNegative100": {
+      "$type": "dimension",
+      "$value": "-2.25rem"
+    },
+    "spaceNegative110": {
+      "$type": "dimension",
+      "$value": "-2.5rem"
+    },
+    "spaceNegative120": {
+      "$type": "dimension",
+      "$value": "-2.75rem"
+    },
+    "spaceNegative130": {
+      "$type": "dimension",
+      "$value": "-3rem"
+    },
+    "spaceNegative140": {
+      "$type": "dimension",
+      "$value": "-3.25rem"
+    },
+    "spaceNegative150": {
+      "$type": "dimension",
+      "$value": "-3.5rem"
+    },
+    "spaceNegative160": {
+      "$type": "dimension",
+      "$value": "-3.75rem"
+    },
+    "spaceNegative170": {
+      "$type": "dimension",
+      "$value": "-4rem"
+    },
+    "spaceNegative180": {
+      "$type": "dimension",
+      "$value": "-4.25rem"
+    },
+    "spaceNegative190": {
+      "$type": "dimension",
+      "$value": "-4.5rem"
+    },
+    "spaceNegative20": {
+      "$type": "dimension",
+      "$value": "-0.25rem"
+    },
+    "spaceNegative200": {
+      "$type": "dimension",
+      "$value": "-4.75rem"
+    },
+    "spaceNegative30": {
+      "$type": "dimension",
+      "$value": "-0.5rem"
+    },
+    "spaceNegative40": {
+      "$type": "dimension",
+      "$value": "-0.75rem"
+    },
+    "spaceNegative50": {
+      "$type": "dimension",
+      "$value": "-1rem"
+    },
+    "spaceNegative60": {
+      "$type": "dimension",
+      "$value": "-1.25rem"
+    },
+    "spaceNegative70": {
+      "$type": "dimension",
+      "$value": "-1.5rem"
+    },
+    "spaceNegative80": {
+      "$type": "dimension",
+      "$value": "-1.75rem"
+    },
+    "spaceNegative90": {
+      "$type": "dimension",
+      "$value": "-2rem"
+    },
+    "zIndex0": {
+      "$type": "string",
+      "$value": "0"
+    },
+    "zIndex10": {
+      "$type": "string",
+      "$value": "10"
+    },
+    "zIndex20": {
+      "$type": "string",
+      "$value": "20"
+    },
+    "zIndex30": {
+      "$type": "string",
+      "$value": "30"
+    },
+    "zIndex40": {
+      "$type": "string",
+      "$value": "40"
+    },
+    "zIndex50": {
+      "$type": "string",
+      "$value": "50"
+    },
+    "zIndex60": {
+      "$type": "string",
+      "$value": "60"
+    },
+    "zIndex70": {
+      "$type": "string",
+      "$value": "70"
+    },
+    "zIndex80": {
+      "$type": "string",
+      "$value": "80"
+    },
+    "zIndex90": {
+      "$type": "string",
+      "$value": "90"
+    },
+    "backgroundColors": {
+      "colorBackground": {
+        "$type": "color",
+        "$value": "rgb(244, 244, 246)"
+      },
+      "colorBackgroundAvailable": {
+        "$type": "color",
+        "$value": "rgb(20, 176, 83)"
+      },
+      "colorBackgroundBody": {
+        "$type": "color",
+        "$value": "rgb(255, 255, 255)"
+      },
+      "colorBackgroundBodyElevation": {
+        "$type": "color",
+        "$value": "rgb(249, 249, 250)"
+      },
+      "colorBackgroundBodyElevationPrimary": {
+        "$type": "color",
+        "$value": "rgb(244, 249, 255)"
+      },
+      "colorBackgroundBodyInverse": {
+        "$type": "color",
+        "$value": "rgb(18, 28, 45)"
+      },
+      "colorBackgroundBrand": {
+        "$type": "color",
+        "$value": "rgb(0, 20, 137)"
+      },
+      "colorBackgroundBrand10": {
+        "$type": "color",
+        "$value": "rgb(242, 190, 90)"
+      },
+      "colorBackgroundBrand20": {
+        "$type": "color",
+        "$value": "rgb(81, 169, 227)"
+      },
+      "colorBackgroundBrand30": {
+        "$type": "color",
+        "$value": "rgb(106, 221, 178)"
+      },
+      "colorBackgroundBrandHighlight": {
+        "$type": "color",
+        "$value": "rgb(242, 47, 70)"
+      },
+      "colorBackgroundBrandHighlightWeakest": {
+        "$type": "color",
+        "$value": "rgba(242, 47, 70, 0.1)"
+      },
+      "colorBackgroundBrandStrong": {
+        "$type": "color",
+        "$value": "rgb(3, 11, 93)"
+      },
+      "colorBackgroundBrandStronger": {
+        "$type": "color",
+        "$value": "rgb(6, 3, 58)"
+      },
+      "colorBackgroundBusy": {
+        "$type": "color",
+        "$value": "rgb(244, 124, 34)"
+      },
+      "colorBackgroundDecorative10Weakest": {
+        "$type": "color",
+        "$value": "rgb(244, 244, 246)"
+      },
+      "colorBackgroundDecorative20Weakest": {
+        "$type": "color",
+        "$value": "rgb(235, 244, 255)"
+      },
+      "colorBackgroundDecorative30Weakest": {
+        "$type": "color",
+        "$value": "rgb(237, 253, 243)"
+      },
+      "colorBackgroundDecorative40Weakest": {
+        "$type": "color",
+        "$value": "rgb(245, 240, 252)"
+      },
+      "colorBackgroundDestructive": {
+        "$type": "color",
+        "$value": "rgb(219, 19, 42)"
+      },
+      "colorBackgroundDestructiveStrong": {
+        "$type": "color",
+        "$value": "rgb(117, 12, 12)"
+      },
+      "colorBackgroundDestructiveStronger": {
+        "$type": "color",
+        "$value": "rgb(74, 11, 11)"
+      },
+      "colorBackgroundDestructiveStrongest": {
+        "$type": "color",
+        "$value": "rgb(49, 12, 12)"
+      },
+      "colorBackgroundDestructiveWeak": {
+        "$type": "color",
+        "$value": "rgb(246, 177, 177)"
+      },
+      "colorBackgroundDestructiveWeaker": {
+        "$type": "color",
+        "$value": "rgb(252, 207, 207)"
+      },
+      "colorBackgroundDestructiveWeakest": {
+        "$type": "color",
+        "$value": "rgb(254, 245, 245)"
+      },
+      "colorBackgroundElevation": {
+        "$type": "color",
+        "$value": "rgb(237, 238, 242)"
+      },
+      "colorBackgroundError": {
+        "$type": "color",
+        "$value": "rgb(219, 19, 42)"
+      },
+      "colorBackgroundErrorStrong": {
+        "$type": "color",
+        "$value": "rgb(117, 12, 12)"
+      },
+      "colorBackgroundErrorStronger": {
+        "$type": "color",
+        "$value": "rgb(74, 11, 11)"
+      },
+      "colorBackgroundErrorStrongest": {
+        "$type": "color",
+        "$value": "rgb(49, 12, 12)"
+      },
+      "colorBackgroundErrorWeakest": {
+        "$type": "color",
+        "$value": "rgb(254, 245, 245)"
+      },
+      "colorBackgroundInverse": {
+        "$type": "color",
+        "$value": "rgb(31, 48, 76)"
+      },
+      "colorBackgroundInverseElevation": {
+        "$type": "color",
+        "$value": "rgb(37, 57, 91)"
+      },
+      "colorBackgroundInverseStrong": {
+        "$type": "color",
+        "$value": "rgb(57, 71, 98)"
+      },
+      "colorBackgroundInverseStrongElevation": {
+        "$type": "color",
+        "$value": "rgb(37, 57, 91)"
+      },
+      "colorBackgroundInverseStronger": {
+        "$type": "color",
+        "$value": "rgb(57, 71, 98)"
+      },
+      "colorBackgroundInverseStrongerElevation": {
+        "$type": "color",
+        "$value": "rgb(64, 79, 110)"
+      },
+      "colorBackgroundInverseStrongest": {
+        "$type": "color",
+        "$value": "rgb(255, 255, 255)"
+      },
+      "colorBackgroundInverseWeakElevation": {
+        "$type": "color",
+        "$value": "rgb(37, 57, 91)"
+      },
+      "colorBackgroundNeutralWeakest": {
+        "$type": "color",
+        "$value": "rgb(235, 244, 255)"
+      },
+      "colorBackgroundNew": {
+        "$type": "color",
+        "$value": "rgb(245, 240, 252)"
+      },
+      "colorBackgroundNewWeakest": {
+        "$type": "color",
+        "$value": "rgb(250, 247, 253)"
+      },
+      "colorBackgroundNotification": {
+        "$type": "color",
+        "$value": "rgb(219, 19, 42)"
+      },
+      "colorBackgroundOffline": {
+        "$type": "color",
+        "$value": "rgb(139, 147, 170)"
+      },
+      "colorBackgroundOverlay": {
+        "$type": "color",
+        "$value": "rgba(6, 3, 58, 0.4)"
+      },
+      "colorBackgroundPrimary": {
+        "$type": "color",
+        "$value": "rgb(2, 99, 224)"
+      },
+      "colorBackgroundPrimaryStrong": {
+        "$type": "color",
+        "$value": "rgb(0, 20, 137)"
+      },
+      "colorBackgroundPrimaryStronger": {
+        "$type": "color",
+        "$value": "rgb(3, 11, 93)"
+      },
+      "colorBackgroundPrimaryStrongest": {
+        "$type": "color",
+        "$value": "rgb(6, 3, 58)"
+      },
+      "colorBackgroundPrimaryWeak": {
+        "$type": "color",
+        "$value": "rgb(153, 205, 255)"
+      },
+      "colorBackgroundPrimaryWeaker": {
+        "$type": "color",
+        "$value": "rgb(204, 228, 255)"
+      },
+      "colorBackgroundPrimaryWeakest": {
+        "$type": "color",
+        "$value": "rgb(235, 244, 255)"
+      },
+      "colorBackgroundRequired": {
+        "$type": "color",
+        "$value": "rgb(236, 91, 91)"
+      },
+      "colorBackgroundRowStriped": {
+        "$type": "color",
+        "$value": "rgb(244, 244, 246)"
+      },
+      "colorBackgroundStrong": {
+        "$type": "color",
+        "$value": "rgb(225, 227, 234)"
+      },
+      "colorBackgroundStrongElevation": {
+        "$type": "color",
+        "$value": "rgb(225, 227, 234)"
+      },
+      "colorBackgroundStronger": {
+        "$type": "color",
+        "$value": "rgb(136, 145, 170)"
+      },
+      "colorBackgroundStrongest": {
+        "$type": "color",
+        "$value": "rgb(75, 86, 113)"
+      },
+      "colorBackgroundSubaccount": {
+        "$type": "color",
+        "$value": "rgb(255, 251, 234)"
+      },
+      "colorBackgroundSuccess": {
+        "$type": "color",
+        "$value": "rgb(20, 176, 83)"
+      },
+      "colorBackgroundSuccessWeakest": {
+        "$type": "color",
+        "$value": "rgb(237, 253, 243)"
+      },
+      "colorBackgroundTrial": {
+        "$type": "color",
+        "$value": "rgb(209, 250, 224)"
+      },
+      "colorBackgroundUnavailable": {
+        "$type": "color",
+        "$value": "rgb(219, 19, 42)"
+      },
+      "colorBackgroundUser": {
+        "$type": "color",
+        "$value": "rgb(200, 175, 240)"
+      },
+      "colorBackgroundWarning": {
+        "$type": "color",
+        "$value": "rgb(244, 124, 34)"
+      },
+      "colorBackgroundWarningWeakest": {
+        "$type": "color",
+        "$value": "rgb(254, 245, 238)"
+      },
+      "colorBackgroundWeak": {
+        "$type": "color",
+        "$value": "rgb(249, 249, 250)"
+      },
+      "colorBackgroundWeakElevation": {
+        "$type": "color",
+        "$value": "rgb(249, 249, 250)"
+      },
+      "colorBackgroundWeaker": {
+        "$type": "color",
+        "$value": "rgb(255, 255, 255)"
+      },
+      "colorBackgroundWeakerElevation": {
+        "$type": "color",
+        "$value": "rgb(249, 249, 250)"
+      },
+      "colorBackgroundWeakest": {
+        "$type": "color",
+        "$value": "rgb(255, 255, 255)"
+      }
+    },
+    "borderColors": {
+      "colorBorder": {
+        "$type": "color",
+        "$value": "rgb(139, 147, 170)"
+      },
+      "colorBorderDecorative10Weaker": {
+        "$type": "color",
+        "$value": "rgb(225, 227, 234)"
+      },
+      "colorBorderDecorative20Weaker": {
+        "$type": "color",
+        "$value": "rgb(204, 228, 255)"
+      },
+      "colorBorderDecorative30Weaker": {
+        "$type": "color",
+        "$value": "rgb(209, 250, 224)"
+      },
+      "colorBorderDecorative40Weaker": {
+        "$type": "color",
+        "$value": "rgb(231, 220, 250)"
+      },
+      "colorBorderDestructive": {
+        "$type": "color",
+        "$value": "rgb(219, 19, 42)"
+      },
+      "colorBorderDestructiveStrong": {
+        "$type": "color",
+        "$value": "rgb(117, 12, 12)"
+      },
+      "colorBorderDestructiveStronger": {
+        "$type": "color",
+        "$value": "rgb(74, 11, 11)"
+      },
+      "colorBorderDestructiveStrongest": {
+        "$type": "color",
+        "$value": "rgb(49, 12, 12)"
+      },
+      "colorBorderDestructiveWeak": {
+        "$type": "color",
+        "$value": "rgb(246, 177, 177)"
+      },
+      "colorBorderDestructiveWeaker": {
+        "$type": "color",
+        "$value": "rgb(252, 207, 207)"
+      },
+      "colorBorderDestructiveWeakest": {
+        "$type": "color",
+        "$value": "rgb(254, 236, 236)"
+      },
+      "colorBorderError": {
+        "$type": "color",
+        "$value": "rgb(219, 19, 42)"
+      },
+      "colorBorderErrorStrong": {
+        "$type": "color",
+        "$value": "rgb(117, 12, 12)"
+      },
+      "colorBorderErrorStronger": {
+        "$type": "color",
+        "$value": "rgb(74, 11, 11)"
+      },
+      "colorBorderErrorStrongest": {
+        "$type": "color",
+        "$value": "rgb(49, 12, 12)"
+      },
+      "colorBorderErrorWeak": {
+        "$type": "color",
+        "$value": "rgb(245, 138, 138)"
+      },
+      "colorBorderErrorWeaker": {
+        "$type": "color",
+        "$value": "rgb(252, 207, 207)"
+      },
+      "colorBorderErrorWeakest": {
+        "$type": "color",
+        "$value": "rgb(254, 236, 236)"
+      },
+      "colorBorderInverse": {
+        "$type": "color",
+        "$value": "rgb(136, 145, 170)"
+      },
+      "colorBorderInverseStrong": {
+        "$type": "color",
+        "$value": "rgb(225, 227, 234)"
+      },
+      "colorBorderInverseStronger": {
+        "$type": "color",
+        "$value": "rgb(244, 244, 246)"
+      },
+      "colorBorderInverseStrongest": {
+        "$type": "color",
+        "$value": "rgb(255, 255, 255)"
+      },
+      "colorBorderInverseWeaker": {
+        "$type": "color",
+        "$value": "rgb(57, 71, 98)"
+      },
+      "colorBorderInverseWeakest": {
+        "$type": "color",
+        "$value": "rgb(31, 48, 76)"
+      },
+      "colorBorderNeutral": {
+        "$type": "color",
+        "$value": "rgb(2, 99, 224)"
+      },
+      "colorBorderNeutralWeak": {
+        "$type": "color",
+        "$value": "rgb(102, 179, 255)"
+      },
+      "colorBorderNeutralWeaker": {
+        "$type": "color",
+        "$value": "rgb(204, 228, 255)"
+      },
+      "colorBorderNewWeak": {
+        "$type": "color",
+        "$value": "rgb(166, 127, 227)"
+      },
+      "colorBorderNewWeaker": {
+        "$type": "color",
+        "$value": "rgb(231, 220, 250)"
+      },
+      "colorBorderPrimary": {
+        "$type": "color",
+        "$value": "rgb(2, 99, 224)"
+      },
+      "colorBorderPrimaryStrong": {
+        "$type": "color",
+        "$value": "rgb(0, 20, 137)"
+      },
+      "colorBorderPrimaryStronger": {
+        "$type": "color",
+        "$value": "rgb(3, 11, 93)"
+      },
+      "colorBorderPrimaryStrongest": {
+        "$type": "color",
+        "$value": "rgb(6, 3, 58)"
+      },
+      "colorBorderPrimaryWeak": {
+        "$type": "color",
+        "$value": "rgb(153, 205, 255)"
+      },
+      "colorBorderPrimaryWeaker": {
+        "$type": "color",
+        "$value": "rgb(204, 228, 255)"
+      },
+      "colorBorderPrimaryWeakest": {
+        "$type": "color",
+        "$value": "rgb(235, 244, 255)"
+      },
+      "colorBorderStrong": {
+        "$type": "color",
+        "$value": "rgb(96, 107, 133)"
+      },
+      "colorBorderSuccess": {
+        "$type": "color",
+        "$value": "rgb(20, 176, 83)"
+      },
+      "colorBorderSuccessWeak": {
+        "$type": "color",
+        "$value": "rgb(54, 213, 118)"
+      },
+      "colorBorderSuccessWeaker": {
+        "$type": "color",
+        "$value": "rgb(209, 250, 224)"
+      },
+      "colorBorderSuccessWeakest": {
+        "$type": "color",
+        "$value": "rgb(237, 253, 243)"
+      },
+      "colorBorderUser": {
+        "$type": "color",
+        "$value": "rgb(231, 220, 250)"
+      },
+      "colorBorderWarning": {
+        "$type": "color",
+        "$value": "rgb(244, 124, 34)"
+      },
+      "colorBorderWarningWeak": {
+        "$type": "color",
+        "$value": "rgb(255, 179, 122)"
+      },
+      "colorBorderWarningWeaker": {
+        "$type": "color",
+        "$value": "rgb(253, 220, 196)"
+      },
+      "colorBorderWarningWeakest": {
+        "$type": "color",
+        "$value": "rgb(254, 245, 238)"
+      },
+      "colorBorderWeak": {
+        "$type": "color",
+        "$value": "rgb(202, 205, 216)"
+      },
+      "colorBorderWeaker": {
+        "$type": "color",
+        "$value": "rgb(225, 227, 234)"
+      },
+      "colorBorderWeakest": {
+        "$type": "color",
+        "$value": "rgb(255, 255, 255)"
+      }
+    },
+    "borderWidths": {
+      "borderWidth0": {
+        "$type": "string",
+        "$value": "0"
+      },
+      "borderWidth10": {
+        "$type": "dimension",
+        "$value": "1px"
+      },
+      "borderWidth20": {
+        "$type": "dimension",
+        "$value": "2px"
+      },
+      "borderWidth30": {
+        "$type": "dimension",
+        "$value": "4px"
+      },
+      "borderWidth40": {
+        "$type": "dimension",
+        "$value": "8px"
+      }
+    },
+    "boxShadows": {
+      "shadow": {
+        "$type": "string",
+        "$value": "0 4px 16px 0 rgba(18, 28, 45, 0.2)"
+      },
+      "shadowBorder": {
+        "$type": "string",
+        "$value": "0 0 0 1px #8B93AA"
+      },
+      "shadowBorderBottom": {
+        "$type": "string",
+        "$value": "0 1px 0 0 #8B93AA"
+      },
+      "shadowBorderBottomBrand10Strong": {
+        "$type": "string",
+        "$value": "0 1px 0 #855c15"
+      },
+      "shadowBorderBottomBrand20Strong": {
+        "$type": "string",
+        "$value": "0 1px 0 #043cb5"
+      },
+      "shadowBorderBottomBrand30Strong": {
+        "$type": "string",
+        "$value": "0 1px 0 #0e7c3a"
+      },
+      "shadowBorderBottomDecorative10Weaker": {
+        "$type": "string",
+        "$value": "0 1px 0 #e1e3ea"
+      },
+      "shadowBorderBottomDecorative20Weaker": {
+        "$type": "string",
+        "$value": "0 1px 0 #cce4ff"
+      },
+      "shadowBorderBottomDecorative30Weaker": {
+        "$type": "string",
+        "$value": "0 1px 0 #d1fae0"
+      },
+      "shadowBorderBottomDecorative40Weaker": {
+        "$type": "string",
+        "$value": "0 1px 0 #e7dcfa"
+      },
+      "shadowBorderBottomErrorWeaker": {
+        "$type": "string",
+        "$value": "0 1px 0 #fccfcf"
+      },
+      "shadowBorderBottomInverseNewWeaker": {
+        "$type": "string",
+        "$value": "0 1px 0 #5817bd"
+      },
+      "shadowBorderBottomInverseWeaker": {
+        "$type": "string",
+        "$value": "0 1px 0 #394762"
+      },
+      "shadowBorderBottomInverseWeakerInset": {
+        "$type": "string",
+        "$value": "inset 0 -1px 0 0 #394762"
+      },
+      "shadowBorderBottomNeutralWeaker": {
+        "$type": "string",
+        "$value": "0 1px 0 #cce4ff"
+      },
+      "shadowBorderBottomNewWeaker": {
+        "$type": "string",
+        "$value": "0 1px 0 #e7dcfa"
+      },
+      "shadowBorderBottomNotificationStronger": {
+        "$type": "string",
+        "$value": "0 1px 0 #4a0b0b"
+      },
+      "shadowBorderBottomPrimary": {
+        "$type": "string",
+        "$value": "0 1px 0 #006dfa"
+      },
+      "shadowBorderBottomSubaccount": {
+        "$type": "string",
+        "$value": "0 1px 0 #ffdd35"
+      },
+      "shadowBorderBottomSuccessWeaker": {
+        "$type": "string",
+        "$value": "0 1px 0 #d1fae0"
+      },
+      "shadowBorderBottomWarningWeaker": {
+        "$type": "string",
+        "$value": "0 1px 0 #fddcc4"
+      },
+      "shadowBorderBottomWeak": {
+        "$type": "string",
+        "$value": "0 1px 0 #cacdd8"
+      },
+      "shadowBorderBottomWeakInset": {
+        "$type": "string",
+        "$value": "inset 0 -1px 0 0 #cacdd8"
+      },
+      "shadowBorderBrand10": {
+        "$type": "string",
+        "$value": "saffron"
+      },
+      "shadowBorderBrand20": {
+        "$type": "string",
+        "$value": "sky"
+      },
+      "shadowBorderBrand30": {
+        "$type": "string",
+        "$value": "mint"
+      },
+      "shadowBorderDecorative10Weaker": {
+        "$type": "string",
+        "$value": "0 0 0 1px #e1e3ea"
+      },
+      "shadowBorderDecorative20Weaker": {
+        "$type": "string",
+        "$value": "0 0 0 1px #cce4ff"
+      },
+      "shadowBorderDecorative30Weaker": {
+        "$type": "string",
+        "$value": "0 0 0 1px #d1fae0"
+      },
+      "shadowBorderDecorative40Weaker": {
+        "$type": "string",
+        "$value": "0 0 0 1px #e7dcfa"
+      },
+      "shadowBorderDestructive": {
+        "$type": "string",
+        "$value": "0 0 0 1px #DB132A"
+      },
+      "shadowBorderDestructiveStrong": {
+        "$type": "string",
+        "$value": "0 0 0 1px #750c0c"
+      },
+      "shadowBorderDestructiveStronger": {
+        "$type": "string",
+        "$value": "0 0 0 1px #4a0b0b"
+      },
+      "shadowBorderDestructiveStrongest": {
+        "$type": "string",
+        "$value": "0 0 0 1px #310c0c"
+      },
+      "shadowBorderDestructiveWeak": {
+        "$type": "string",
+        "$value": "0 0 0 1px #f6b1b1"
+      },
+      "shadowBorderDestructiveWeaker": {
+        "$type": "string",
+        "$value": "0 0 0 1px #fccfcf"
+      },
+      "shadowBorderError": {
+        "$type": "string",
+        "$value": "0 0 0 1px #DB132A"
+      },
+      "shadowBorderErrorStrong": {
+        "$type": "string",
+        "$value": "0 0 0 1px #750c0c"
+      },
+      "shadowBorderErrorStronger": {
+        "$type": "string",
+        "$value": "0 0 0 1px #4a0b0b"
+      },
+      "shadowBorderErrorStrongest": {
+        "$type": "string",
+        "$value": "0 0 0 1px #310c0c"
+      },
+      "shadowBorderErrorWeak": {
+        "$type": "string",
+        "$value": "0 0 0 1px #EC5B5B"
+      },
+      "shadowBorderErrorWeaker": {
+        "$type": "string",
+        "$value": "0 0 0 1px #fccfcf"
+      },
+      "shadowBorderInverse": {
+        "$type": "string",
+        "$value": "0 0 0 1px #8891aa"
+      },
+      "shadowBorderInverseNewWeaker": {
+        "$type": "string",
+        "$value": "0 0 0 1px #5817bd"
+      },
+      "shadowBorderInverseStrong": {
+        "$type": "string",
+        "$value": "0 0 0 1px #e1e3ea"
+      },
+      "shadowBorderInverseStronger": {
+        "$type": "string",
+        "$value": "0 0 0 1px #f4f4f6"
+      },
+      "shadowBorderInverseStrongest": {
+        "$type": "string",
+        "$value": "0 0 0 1px #ffffff"
+      },
+      "shadowBorderInverseWeaker": {
+        "$type": "string",
+        "$value": "0 0 0 1px #394762"
+      },
+      "shadowBorderInverseWeakest": {
+        "$type": "string",
+        "$value": "0 0 0 1px #1f304c"
+      },
+      "shadowBorderNeutralWeaker": {
+        "$type": "string",
+        "$value": "0 0 0 1px #cce4ff"
+      },
+      "shadowBorderNewWeaker": {
+        "$type": "string",
+        "$value": "0 0 0 1px #e7dcfa"
+      },
+      "shadowBorderNotification": {
+        "$type": "string",
+        "$value": "0 1px 0 #DB132A"
+      },
+      "shadowBorderPrimary": {
+        "$type": "string",
+        "$value": "0 0 0 1px #0263e0"
+      },
+      "shadowBorderPrimaryStrong": {
+        "$type": "string",
+        "$value": "0 0 0 1px #001489"
+      },
+      "shadowBorderPrimaryStronger": {
+        "$type": "string",
+        "$value": "0 0 0 1px #030b5d"
+      },
+      "shadowBorderPrimaryStrongest": {
+        "$type": "string",
+        "$value": "0 0 0 1px #06033a"
+      },
+      "shadowBorderPrimaryWeak": {
+        "$type": "string",
+        "$value": "0 0 0 1px #99cdff"
+      },
+      "shadowBorderPrimaryWeaker": {
+        "$type": "string",
+        "$value": "0 0 0 1px #cce4ff"
+      },
+      "shadowBorderRightInverseStrong": {
+        "$type": "string",
+        "$value": "1px 0 #e1e3ea"
+      },
+      "shadowBorderStrong": {
+        "$type": "string",
+        "$value": "0 0 0 1px #606b85"
+      },
+      "shadowBorderSubaccount": {
+        "$type": "string",
+        "$value": "0 0 0 1px #fff1b3"
+      },
+      "shadowBorderSuccessWeaker": {
+        "$type": "string",
+        "$value": "0 0 0 1px #d1fae0"
+      },
+      "shadowBorderTopInverseStrongest": {
+        "$type": "string",
+        "$value": "0 -1px 0 #cce4ff"
+      },
+      "shadowBorderTopPrimary": {
+        "$type": "string",
+        "$value": "0 -1px 0 #006dfa"
+      },
+      "shadowBorderTopPrimaryStrongest": {
+        "$type": "string",
+        "$value": "0 -1px 0 #030b5d"
+      },
+      "shadowBorderUser": {
+        "$type": "string",
+        "$value": "0 0 0 1px #8c5bd8"
+      },
+      "shadowBorderWarningWeaker": {
+        "$type": "string",
+        "$value": "0 0 0 1px #fddcc4"
+      },
+      "shadowBorderWeak": {
+        "$type": "string",
+        "$value": "0 0 0 1px #cacdd8"
+      },
+      "shadowBorderWeaker": {
+        "$type": "string",
+        "$value": "0 0 0 1px #e1e3ea"
+      },
+      "shadowCard": {
+        "$type": "string",
+        "$value": "0 2px 8px 0 rgba(18, 28, 45, 0.1)"
+      },
+      "shadowElevation05": {
+        "$type": "string",
+        "$value": "0 0 0 1px #edeef2"
+      },
+      "shadowElevation10": {
+        "$type": "string",
+        "$value": "0 -1px 0 0 #f4f4f6, 0 3px 4px 0 rgba(15, 22, 33, 0.1)"
+      },
+      "shadowElevation20": {
+        "$type": "string",
+        "$value": "0 6px 8px 0 rgba(15, 22, 33, 0.1), 16px 16px 32px 0 rgba(15, 22, 33, 0.05)"
+      },
+      "shadowElevationBottom05": {
+        "$type": "string",
+        "$value": "0 1px 0 0 #edeef2"
+      },
+      "shadowElevationBottomInverse05": {
+        "$type": "string",
+        "$value": "0 1px 0 0 #1f304c"
+      },
+      "shadowElevationInverse05": {
+        "$type": "string",
+        "$value": "0 0 0 1px #1f304c"
+      },
+      "shadowElevationInverse10": {
+        "$type": "string",
+        "$value": "0 -1px 0 0 #1f304c, 0 3px 4px 0 rgba(0, 0, 0, 0.1)"
+      },
+      "shadowElevationLeft20": {
+        "$type": "string",
+        "$value": "0 0 0 1px #f9f9fa, -4px 0 8px 0 rgba(15, 22, 33, 0.1), -16px 0 32px 0 rgba(15, 22, 33, 0.05)"
+      },
+      "shadowElevationRightInverse05": {
+        "$type": "string",
+        "$value": "1px 0 0 0 #1f304c"
+      },
+      "shadowElevationTop05": {
+        "$type": "string",
+        "$value": "0 -1px 0 0 #edeef2"
+      },
+      "shadowElevationTop20": {
+        "$type": "string",
+        "$value": "0 0 0 1px #f9f9fa, 0 6px 8px 0 rgba(15, 22, 33, 0.1), 16px 16px 32px 0 rgba(15, 22, 33, 0.05)"
+      },
+      "shadowFocus": {
+        "$type": "string",
+        "$value": "0 0 0 4px rgba(2, 99, 224, 0.7)"
+      },
+      "shadowFocusInset": {
+        "$type": "string",
+        "$value": "inset 0 0 0 2px rgba(2, 99, 224, 0.7)"
+      },
+      "shadowFocusInverse": {
+        "$type": "string",
+        "$value": "0 0 0 4px rgba(255, 255, 255, 0.4)"
+      },
+      "shadowFocusInverseInset": {
+        "$type": "string",
+        "$value": "inset 0 0 0 2px rgba(255, 255, 255, 0.4)"
+      },
+      "shadowFocusShadowBorder": {
+        "$type": "string",
+        "$value": "0 0 0 4px rgba(2, 99, 224, 0.7), 0 0 0 1px #8891aa"
+      },
+      "shadowHigh": {
+        "$type": "string",
+        "$value": "0 16px 24px 0 rgba(18, 28, 45, 0.2)"
+      },
+      "shadowLeft": {
+        "$type": "string",
+        "$value": "4px 0 8px -4px rgba(18, 28, 45, 0.2)"
+      },
+      "shadowLeftInverse": {
+        "$type": "string",
+        "$value": "4px 0 8px -4px rgba(0, 0, 0, 0.4)"
+      },
+      "shadowLow": {
+        "$type": "string",
+        "$value": "0 2px 8px 0 rgba(18, 28, 45, 0.1)"
+      },
+      "shadowRight": {
+        "$type": "string",
+        "$value": "-4px 0 8px -4px rgba(18, 28, 45, 0.2)"
+      },
+      "shadowRightInverse": {
+        "$type": "string",
+        "$value": "-4px 0 8px -4px rgba(0, 0, 0, 0.4)"
+      }
+    },
+    "colors": {
+      "colorBrand": {
+        "$type": "color",
+        "$value": "rgb(0, 20, 137)"
+      },
+      "colorBrandHighlight": {
+        "$type": "color",
+        "$value": "rgb(242, 47, 70)"
+      },
+      "colorGray0": {
+        "$type": "color",
+        "$value": "rgb(255, 255, 255)"
+      },
+      "colorGray10": {
+        "$type": "color",
+        "$value": "rgb(244, 244, 246)"
+      },
+      "colorGray20": {
+        "$type": "color",
+        "$value": "rgb(225, 227, 234)"
+      },
+      "colorGray30": {
+        "$type": "color",
+        "$value": "rgb(202, 205, 216)"
+      },
+      "colorGray40": {
+        "$type": "color",
+        "$value": "rgb(139, 147, 170)"
+      },
+      "colorGray50": {
+        "$type": "color",
+        "$value": "rgb(136, 145, 170)"
+      },
+      "colorGray60": {
+        "$type": "color",
+        "$value": "rgb(96, 107, 133)"
+      },
+      "colorGray70": {
+        "$type": "color",
+        "$value": "rgb(75, 86, 113)"
+      },
+      "colorGray80": {
+        "$type": "color",
+        "$value": "rgb(57, 71, 98)"
+      },
+      "colorGray90": {
+        "$type": "color",
+        "$value": "rgb(31, 48, 76)"
+      },
+      "colorGray100": {
+        "$type": "color",
+        "$value": "rgb(18, 28, 45)"
+      }
+    },
+    "colorSchemes": {
+      "colorScheme": {
+        "$type": "string",
+        "$value": "light"
+      }
+    },
+    "dataVisualization": {
+      "colorDataVisualization1": {
+        "$type": "color",
+        "$value": "rgb(0, 20, 137)"
+      },
+      "colorDataVisualization2": {
+        "$type": "color",
+        "$value": "rgb(14, 124, 58)"
+      },
+      "colorDataVisualization3": {
+        "$type": "color",
+        "$value": "rgb(13, 58, 31)"
+      },
+      "colorDataVisualization4": {
+        "$type": "color",
+        "$value": "rgb(0, 140, 255)"
+      },
+      "colorDataVisualization5": {
+        "$type": "color",
+        "$value": "rgb(57, 71, 98)"
+      },
+      "colorDataVisualization6": {
+        "$type": "color",
+        "$value": "rgb(166, 127, 227)"
+      },
+      "colorDataVisualization7": {
+        "$type": "color",
+        "$value": "rgb(109, 46, 209)"
+      },
+      "colorDataVisualization8": {
+        "$type": "color",
+        "$value": "rgb(136, 145, 170)"
+      },
+      "colorDataVisualization9": {
+        "$type": "color",
+        "$value": "rgb(117, 12, 12)"
+      },
+      "colorDataVisualization10": {
+        "$type": "color",
+        "$value": "rgb(236, 91, 91)"
+      }
+    },
+    "fonts": {
+      "fontFamilyCode": {
+        "$type": "string",
+        "$value": "'TwilioSansMono', Courier, monospace"
+      },
+      "fontFamilyDisplay": {
+        "$type": "string",
+        "$value": "'Inter var experimental', 'Inter var', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif"
+      },
+      "fontFamilyText": {
+        "$type": "string",
+        "$value": "'Inter var experimental', 'Inter var', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif"
+      },
+      "fontFamilyTextChineseSimplified": {
+        "$type": "string",
+        "$value": "'Inter var experimental', 'Inter var', 'Microsoft YaHei New', 微软雅黑, 'Microsoft Yahei', 'Microsoft JhengHei', 宋体, SimSun, sans-serif"
+      },
+      "fontFamilyTextChineseTraditional": {
+        "$type": "string",
+        "$value": "'Inter var experimental', 'Inter var', 'Microsoft JhengHei', 微軟正黑體, 'Microsoft JhengHei UI', 'Microsoft YaHei', 微軟雅黑, 宋体, SimSun, sans-serif"
+      },
+      "fontFamilyTextJapanese": {
+        "$type": "string",
+        "$value": "'Inter var experimental', 'Inter var', Hiragino Sans, 'ヒラギノ角ゴ ProN W3', 'Hiragino Kaku Gothic ProN', 'メイリオ', Meiryo, Osaka, 'MS PGothic', sans-serif"
+      },
+      "fontFamilyTextKorean": {
+        "$type": "string",
+        "$value": "'Inter var experimental', 'Inter var', 'Microsoft JhengHei', 微軟正黑體, 'Microsoft JhengHei UI', 'Microsoft YaHei', 微軟雅黑, 宋体, SimSun, sans-serif"
+      }
+    },
+    "fontSizes": {
+      "fontSize10": {
+        "$type": "dimension",
+        "$value": "0.625rem"
+      },
+      "fontSize20": {
+        "$type": "dimension",
+        "$value": "0.75rem"
+      },
+      "fontSize30": {
+        "$type": "dimension",
+        "$value": "0.875rem"
+      },
+      "fontSize40": {
+        "$type": "dimension",
+        "$value": "1rem"
+      },
+      "fontSize50": {
+        "$type": "dimension",
+        "$value": "1.125rem"
+      },
+      "fontSize60": {
+        "$type": "dimension",
+        "$value": "1.25rem"
+      },
+      "fontSize70": {
+        "$type": "dimension",
+        "$value": "1.5rem"
+      },
+      "fontSize80": {
+        "$type": "dimension",
+        "$value": "1.75rem"
+      },
+      "fontSize90": {
+        "$type": "dimension",
+        "$value": "2rem"
+      },
+      "fontSize100": {
+        "$type": "dimension",
+        "$value": "2.5rem"
+      },
+      "fontSize110": {
+        "$type": "dimension",
+        "$value": "3rem"
+      },
+      "fontSizeBase": {
+        "$type": "dimension",
+        "$value": "100%"
+      },
+      "fontSizeDisplay10": {
+        "$type": "dimension",
+        "$value": "2rem"
+      },
+      "fontSizeDisplay20": {
+        "$type": "dimension",
+        "$value": "3rem"
+      },
+      "fontSizeDisplay30": {
+        "$type": "dimension",
+        "$value": "4rem"
+      }
+    },
+    "fontWeights": {
+      "fontWeightLight": {
+        "$type": "string",
+        "$value": "400"
+      },
+      "fontWeightNormal": {
+        "$type": "string",
+        "$value": "400"
+      },
+      "fontWeightMedium": {
+        "$type": "string",
+        "$value": "500"
+      },
+      "fontWeightSemibold": {
+        "$type": "string",
+        "$value": "600"
+      },
+      "fontWeightBold": {
+        "$type": "string",
+        "$value": "700"
+      },
+      "fontWeightExtrabold": {
+        "$type": "string",
+        "$value": "800"
+      }
+    },
+    "lineHeights": {
+      "lineHeight0": {
+        "$type": "string",
+        "$value": "0"
+      },
+      "lineHeight05": {
+        "$type": "dimension",
+        "$value": "0.75rem"
+      },
+      "lineHeight10": {
+        "$type": "dimension",
+        "$value": "1rem"
+      },
+      "lineHeight20": {
+        "$type": "dimension",
+        "$value": "1.25rem"
+      },
+      "lineHeight30": {
+        "$type": "dimension",
+        "$value": "1.25rem"
+      },
+      "lineHeight40": {
+        "$type": "dimension",
+        "$value": "1.5rem"
+      },
+      "lineHeight50": {
+        "$type": "dimension",
+        "$value": "1.75rem"
+      },
+      "lineHeight60": {
+        "$type": "dimension",
+        "$value": "1.75rem"
+      },
+      "lineHeight70": {
+        "$type": "dimension",
+        "$value": "2rem"
+      },
+      "lineHeight80": {
+        "$type": "dimension",
+        "$value": "2.5rem"
+      },
+      "lineHeight90": {
+        "$type": "dimension",
+        "$value": "2.5rem"
+      },
+      "lineHeight100": {
+        "$type": "dimension",
+        "$value": "3.25rem"
+      },
+      "lineHeight110": {
+        "$type": "dimension",
+        "$value": "4rem"
+      },
+      "lineHeightDisplay10": {
+        "$type": "dimension",
+        "$value": "2.5rem"
+      },
+      "lineHeightDisplay20": {
+        "$type": "dimension",
+        "$value": "3.75rem"
+      },
+      "lineHeightDisplay30": {
+        "$type": "dimension",
+        "$value": "5rem"
+      }
+    },
+    "radii": {
+      "borderRadius0": {
+        "$type": "string",
+        "$value": "0"
+      },
+      "borderRadius10": {
+        "$type": "dimension",
+        "$value": "2px"
+      },
+      "borderRadius20": {
+        "$type": "dimension",
+        "$value": "4px"
+      },
+      "borderRadius30": {
+        "$type": "dimension",
+        "$value": "8px"
+      },
+      "borderRadius40": {
+        "$type": "dimension",
+        "$value": "12px"
+      },
+      "borderRadius50": {
+        "$type": "dimension",
+        "$value": "16px"
+      },
+      "borderRadius60": {
+        "$type": "dimension",
+        "$value": "20px"
+      },
+      "borderRadius70": {
+        "$type": "dimension",
+        "$value": "24px"
+      },
+      "borderRadius80": {
+        "$type": "dimension",
+        "$value": "28px"
+      },
+      "borderRadius90": {
+        "$type": "dimension",
+        "$value": "32px"
+      },
+      "borderRadiusCircle": {
+        "$type": "dimension",
+        "$value": "50%"
+      },
+      "borderRadiusPill": {
+        "$type": "dimension",
+        "$value": "100px"
+      }
+    },
+    "sizings": {
+      "size0": {
+        "$type": "string",
+        "$value": "0"
+      },
+      "size10": {
+        "$type": "dimension",
+        "$value": "5.5rem"
+      },
+      "size20": {
+        "$type": "dimension",
+        "$value": "12rem"
+      },
+      "size30": {
+        "$type": "dimension",
+        "$value": "18.5rem"
+      },
+      "size40": {
+        "$type": "dimension",
+        "$value": "25rem"
+      },
+      "size50": {
+        "$type": "dimension",
+        "$value": "31.5rem"
+      },
+      "size60": {
+        "$type": "dimension",
+        "$value": "38rem"
+      },
+      "size70": {
+        "$type": "dimension",
+        "$value": "44.5rem"
+      },
+      "size80": {
+        "$type": "dimension",
+        "$value": "51rem"
+      },
+      "size90": {
+        "$type": "dimension",
+        "$value": "57.5rem"
+      },
+      "size100": {
+        "$type": "dimension",
+        "$value": "64rem"
+      },
+      "size110": {
+        "$type": "dimension",
+        "$value": "70.5rem"
+      },
+      "size120": {
+        "$type": "dimension",
+        "$value": "77rem"
+      },
+      "sizeBase0": {
+        "$type": "string",
+        "$value": "0"
+      },
+      "sizeBase10": {
+        "$type": "dimension",
+        "$value": "0.25rem"
+      },
+      "sizeBase20": {
+        "$type": "dimension",
+        "$value": "0.5rem"
+      },
+      "sizeBase30": {
+        "$type": "dimension",
+        "$value": "0.75rem"
+      },
+      "sizeBase40": {
+        "$type": "dimension",
+        "$value": "1rem"
+      },
+      "sizeBase50": {
+        "$type": "dimension",
+        "$value": "1.25rem"
+      },
+      "sizeBase60": {
+        "$type": "dimension",
+        "$value": "1.5rem"
+      },
+      "sizeBase70": {
+        "$type": "dimension",
+        "$value": "1.75rem"
+      },
+      "sizeBase80": {
+        "$type": "dimension",
+        "$value": "2rem"
+      },
+      "sizeBase90": {
+        "$type": "dimension",
+        "$value": "2.25rem"
+      },
+      "sizeIcon05": {
+        "$type": "dimension",
+        "$value": "0.75rem"
+      },
+      "sizeIcon10": {
+        "$type": "dimension",
+        "$value": "1rem"
+      },
+      "sizeIcon20": {
+        "$type": "dimension",
+        "$value": "1.25rem"
+      },
+      "sizeIcon30": {
+        "$type": "dimension",
+        "$value": "1.25rem"
+      },
+      "sizeIcon40": {
+        "$type": "dimension",
+        "$value": "1.5rem"
+      },
+      "sizeIcon50": {
+        "$type": "dimension",
+        "$value": "1.75rem"
+      },
+      "sizeIcon60": {
+        "$type": "dimension",
+        "$value": "1.75rem"
+      },
+      "sizeIcon70": {
+        "$type": "dimension",
+        "$value": "2rem"
+      },
+      "sizeIcon80": {
+        "$type": "dimension",
+        "$value": "2.5rem"
+      },
+      "sizeIcon90": {
+        "$type": "dimension",
+        "$value": "2.5rem"
+      },
+      "sizeIcon100": {
+        "$type": "dimension",
+        "$value": "3.25rem"
+      },
+      "sizeIcon110": {
+        "$type": "dimension",
+        "$value": "4rem"
+      },
+      "sizeSidebar": {
+        "$type": "dimension",
+        "$value": "15rem"
+      },
+      "sizeSidebarCompact": {
+        "$type": "dimension",
+        "$value": "4.75rem"
+      },
+      "sizeSquare0": {
+        "$type": "string",
+        "$value": "0"
+      },
+      "sizeSquare10": {
+        "$type": "dimension",
+        "$value": "0.125rem"
+      },
+      "sizeSquare20": {
+        "$type": "dimension",
+        "$value": "0.25rem"
+      },
+      "sizeSquare25": {
+        "$type": "dimension",
+        "$value": "0.375rem"
+      },
+      "sizeSquare30": {
+        "$type": "dimension",
+        "$value": "0.5rem"
+      },
+      "sizeSquare40": {
+        "$type": "dimension",
+        "$value": "0.75rem"
+      },
+      "sizeSquare50": {
+        "$type": "dimension",
+        "$value": "1rem"
+      },
+      "sizeSquare60": {
+        "$type": "dimension",
+        "$value": "1.25rem"
+      },
+      "sizeSquare70": {
+        "$type": "dimension",
+        "$value": "1.5rem"
+      },
+      "sizeSquare80": {
+        "$type": "dimension",
+        "$value": "1.75rem"
+      },
+      "sizeSquare90": {
+        "$type": "dimension",
+        "$value": "2rem"
+      },
+      "sizeSquare100": {
+        "$type": "dimension",
+        "$value": "2.25rem"
+      },
+      "sizeSquare110": {
+        "$type": "dimension",
+        "$value": "2.5rem"
+      },
+      "sizeSquare120": {
+        "$type": "dimension",
+        "$value": "2.75rem"
+      },
+      "sizeSquare130": {
+        "$type": "dimension",
+        "$value": "3rem"
+      },
+      "sizeSquare140": {
+        "$type": "dimension",
+        "$value": "3.25rem"
+      },
+      "sizeSquare150": {
+        "$type": "dimension",
+        "$value": "3.5rem"
+      },
+      "sizeSquare160": {
+        "$type": "dimension",
+        "$value": "3.75rem"
+      },
+      "sizeSquare170": {
+        "$type": "dimension",
+        "$value": "4rem"
+      },
+      "sizeSquare180": {
+        "$type": "dimension",
+        "$value": "4.25rem"
+      },
+      "sizeSquare190": {
+        "$type": "dimension",
+        "$value": "4.5rem"
+      },
+      "sizeSquare200": {
+        "$type": "dimension",
+        "$value": "4.75rem"
+      },
+      "sizeTopbar": {
+        "$type": "dimension",
+        "$value": "4.75rem"
+      }
+    },
+    "spacings": {
+      "space0": {
+        "$type": "string",
+        "$value": "0"
+      },
+      "space10": {
+        "$type": "dimension",
+        "$value": "0.125rem"
+      },
+      "space20": {
+        "$type": "dimension",
+        "$value": "0.25rem"
+      },
+      "space30": {
+        "$type": "dimension",
+        "$value": "0.5rem"
+      },
+      "space40": {
+        "$type": "dimension",
+        "$value": "0.75rem"
+      },
+      "space50": {
+        "$type": "dimension",
+        "$value": "1rem"
+      },
+      "space60": {
+        "$type": "dimension",
+        "$value": "1.25rem"
+      },
+      "space70": {
+        "$type": "dimension",
+        "$value": "1.5rem"
+      },
+      "space80": {
+        "$type": "dimension",
+        "$value": "1.75rem"
+      },
+      "space90": {
+        "$type": "dimension",
+        "$value": "2rem"
+      },
+      "space100": {
+        "$type": "dimension",
+        "$value": "2.25rem"
+      },
+      "space110": {
+        "$type": "dimension",
+        "$value": "2.5rem"
+      },
+      "space120": {
+        "$type": "dimension",
+        "$value": "2.75rem"
+      },
+      "space130": {
+        "$type": "dimension",
+        "$value": "3rem"
+      },
+      "space140": {
+        "$type": "dimension",
+        "$value": "3.25rem"
+      },
+      "space150": {
+        "$type": "dimension",
+        "$value": "3.5rem"
+      },
+      "space160": {
+        "$type": "dimension",
+        "$value": "3.75rem"
+      },
+      "space170": {
+        "$type": "dimension",
+        "$value": "4rem"
+      },
+      "space180": {
+        "$type": "dimension",
+        "$value": "4.25rem"
+      },
+      "space190": {
+        "$type": "dimension",
+        "$value": "4.5rem"
+      },
+      "space200": {
+        "$type": "dimension",
+        "$value": "4.75rem"
+      },
+      "space210": {
+        "$type": "dimension",
+        "$value": "5rem"
+      },
+      "space220": {
+        "$type": "dimension",
+        "$value": "5.25rem"
+      },
+      "space230": {
+        "$type": "dimension",
+        "$value": "5.5rem"
+      },
+      "space240": {
+        "$type": "dimension",
+        "$value": "5.75rem"
+      },
+      "space250": {
+        "$type": "dimension",
+        "$value": "6rem"
+      },
+      "space260": {
+        "$type": "dimension",
+        "$value": "6.25rem"
+      },
+      "space270": {
+        "$type": "dimension",
+        "$value": "6.5rem"
+      },
+      "space280": {
+        "$type": "dimension",
+        "$value": "6.75rem"
+      },
+      "space290": {
+        "$type": "dimension",
+        "$value": "7rem"
+      },
+      "space300": {
+        "$type": "dimension",
+        "$value": "7.25rem"
+      },
+      "space310": {
+        "$type": "dimension",
+        "$value": "7.5rem"
+      },
+      "spaceNegative10": {
+        "$type": "dimension",
+        "$value": "-0.125rem"
+      },
+      "spaceNegative20": {
+        "$type": "dimension",
+        "$value": "-0.25rem"
+      },
+      "spaceNegative30": {
+        "$type": "dimension",
+        "$value": "-0.5rem"
+      },
+      "spaceNegative40": {
+        "$type": "dimension",
+        "$value": "-0.75rem"
+      },
+      "spaceNegative50": {
+        "$type": "dimension",
+        "$value": "-1rem"
+      },
+      "spaceNegative60": {
+        "$type": "dimension",
+        "$value": "-1.25rem"
+      },
+      "spaceNegative70": {
+        "$type": "dimension",
+        "$value": "-1.5rem"
+      },
+      "spaceNegative80": {
+        "$type": "dimension",
+        "$value": "-1.75rem"
+      },
+      "spaceNegative90": {
+        "$type": "dimension",
+        "$value": "-2rem"
+      },
+      "spaceNegative100": {
+        "$type": "dimension",
+        "$value": "-2.25rem"
+      },
+      "spaceNegative110": {
+        "$type": "dimension",
+        "$value": "-2.5rem"
+      },
+      "spaceNegative120": {
+        "$type": "dimension",
+        "$value": "-2.75rem"
+      },
+      "spaceNegative130": {
+        "$type": "dimension",
+        "$value": "-3rem"
+      },
+      "spaceNegative140": {
+        "$type": "dimension",
+        "$value": "-3.25rem"
+      },
+      "spaceNegative150": {
+        "$type": "dimension",
+        "$value": "-3.5rem"
+      },
+      "spaceNegative160": {
+        "$type": "dimension",
+        "$value": "-3.75rem"
+      },
+      "spaceNegative170": {
+        "$type": "dimension",
+        "$value": "-4rem"
+      },
+      "spaceNegative180": {
+        "$type": "dimension",
+        "$value": "-4.25rem"
+      },
+      "spaceNegative190": {
+        "$type": "dimension",
+        "$value": "-4.5rem"
+      },
+      "spaceNegative200": {
+        "$type": "dimension",
+        "$value": "-4.75rem"
+      }
+    },
+    "textColors": {
+      "colorText": {
+        "$type": "color",
+        "$value": "rgb(18, 28, 45)"
+      },
+      "colorTextBrand": {
+        "$type": "color",
+        "$value": "rgb(18, 28, 45)"
+      },
+      "colorTextBrandHighlight": {
+        "$type": "color",
+        "$value": "rgb(242, 47, 70)"
+      },
+      "colorTextBrandInverse": {
+        "$type": "color",
+        "$value": "rgb(255, 255, 255)"
+      },
+      "colorTextDecorative10": {
+        "$type": "color",
+        "$value": "rgb(96, 107, 133)"
+      },
+      "colorTextDecorative20": {
+        "$type": "color",
+        "$value": "rgb(0, 20, 137)"
+      },
+      "colorTextDecorative30": {
+        "$type": "color",
+        "$value": "rgb(14, 124, 58)"
+      },
+      "colorTextDecorative40": {
+        "$type": "color",
+        "$value": "rgb(109, 46, 209)"
+      },
+      "colorTextDestructive": {
+        "$type": "color",
+        "$value": "rgb(219, 19, 42)"
+      },
+      "colorTextDestructiveStrong": {
+        "$type": "color",
+        "$value": "rgb(173, 17, 17)"
+      },
+      "colorTextDestructiveStronger": {
+        "$type": "color",
+        "$value": "rgb(74, 11, 11)"
+      },
+      "colorTextDestructiveStrongest": {
+        "$type": "color",
+        "$value": "rgb(49, 12, 12)"
+      },
+      "colorTextDestructiveWeak": {
+        "$type": "color",
+        "$value": "rgb(246, 177, 177)"
+      },
+      "colorTextError": {
+        "$type": "color",
+        "$value": "rgb(219, 19, 42)"
+      },
+      "colorTextErrorStrong": {
+        "$type": "color",
+        "$value": "rgb(173, 17, 17)"
+      },
+      "colorTextErrorStronger": {
+        "$type": "color",
+        "$value": "rgb(74, 11, 11)"
+      },
+      "colorTextErrorStrongest": {
+        "$type": "color",
+        "$value": "rgb(49, 12, 12)"
+      },
+      "colorTextErrorWeak": {
+        "$type": "color",
+        "$value": "rgb(236, 91, 91)"
+      },
+      "colorTextIcon": {
+        "$type": "color",
+        "$value": "rgb(96, 107, 133)"
+      },
+      "colorTextIconAvailable": {
+        "$type": "color",
+        "$value": "rgb(14, 124, 58)"
+      },
+      "colorTextIconBrandHighlight": {
+        "$type": "color",
+        "$value": "rgb(242, 47, 70)"
+      },
+      "colorTextIconBrandInverse": {
+        "$type": "color",
+        "$value": "rgb(255, 255, 255)"
+      },
+      "colorTextIconBusy": {
+        "$type": "color",
+        "$value": "rgb(227, 106, 25)"
+      },
+      "colorTextIconError": {
+        "$type": "color",
+        "$value": "rgb(219, 19, 42)"
+      },
+      "colorTextIconInverse": {
+        "$type": "color",
+        "$value": "rgb(136, 145, 170)"
+      },
+      "colorTextIconNeutral": {
+        "$type": "color",
+        "$value": "rgb(0, 20, 137)"
+      },
+      "colorTextIconNew": {
+        "$type": "color",
+        "$value": "rgb(109, 46, 209)"
+      },
+      "colorTextIconNotification": {
+        "$type": "color",
+        "$value": "rgb(236, 91, 91)"
+      },
+      "colorTextIconOffline": {
+        "$type": "color",
+        "$value": "rgb(96, 107, 133)"
+      },
+      "colorTextIconSuccess": {
+        "$type": "color",
+        "$value": "rgb(14, 124, 58)"
+      },
+      "colorTextIconUnavailable": {
+        "$type": "color",
+        "$value": "rgb(219, 19, 42)"
+      },
+      "colorTextIconWarning": {
+        "$type": "color",
+        "$value": "rgb(227, 106, 25)"
+      },
+      "colorTextInverse": {
+        "$type": "color",
+        "$value": "rgb(255, 255, 255)"
+      },
+      "colorTextInverseNew": {
+        "$type": "color",
+        "$value": "rgb(200, 175, 240)"
+      },
+      "colorTextInverseWeak": {
+        "$type": "color",
+        "$value": "rgb(202, 205, 216)"
+      },
+      "colorTextInverseWeaker": {
+        "$type": "color",
+        "$value": "rgb(136, 145, 170)"
+      },
+      "colorTextInverseWeakest": {
+        "$type": "color",
+        "$value": "rgb(75, 86, 113)"
+      },
+      "colorTextLink": {
+        "$type": "color",
+        "$value": "rgb(2, 99, 224)"
+      },
+      "colorTextLinkDestructive": {
+        "$type": "color",
+        "$value": "rgb(219, 19, 42)"
+      },
+      "colorTextLinkDestructiveStrong": {
+        "$type": "color",
+        "$value": "rgb(173, 17, 17)"
+      },
+      "colorTextLinkDestructiveStronger": {
+        "$type": "color",
+        "$value": "rgb(74, 11, 11)"
+      },
+      "colorTextLinkDestructiveStrongest": {
+        "$type": "color",
+        "$value": "rgb(49, 12, 12)"
+      },
+      "colorTextLinkDestructiveWeak": {
+        "$type": "color",
+        "$value": "rgb(246, 177, 177)"
+      },
+      "colorTextLinkStrong": {
+        "$type": "color",
+        "$value": "rgb(0, 20, 137)"
+      },
+      "colorTextLinkStronger": {
+        "$type": "color",
+        "$value": "rgb(3, 11, 93)"
+      },
+      "colorTextLinkStrongest": {
+        "$type": "color",
+        "$value": "rgb(6, 3, 58)"
+      },
+      "colorTextLinkWeak": {
+        "$type": "color",
+        "$value": "rgb(153, 205, 255)"
+      },
+      "colorTextNeutral": {
+        "$type": "color",
+        "$value": "rgb(0, 20, 137)"
+      },
+      "colorTextNew": {
+        "$type": "color",
+        "$value": "rgb(109, 46, 209)"
+      },
+      "colorTextPrimary": {
+        "$type": "color",
+        "$value": "rgb(2, 99, 224)"
+      },
+      "colorTextPrimaryStrong": {
+        "$type": "color",
+        "$value": "rgb(0, 20, 137)"
+      },
+      "colorTextPrimaryStronger": {
+        "$type": "color",
+        "$value": "rgb(3, 11, 93)"
+      },
+      "colorTextPrimaryStrongest": {
+        "$type": "color",
+        "$value": "rgb(6, 3, 58)"
+      },
+      "colorTextPrimaryWeak": {
+        "$type": "color",
+        "$value": "rgb(153, 205, 255)"
+      },
+      "colorTextSubaccount": {
+        "$type": "color",
+        "$value": "rgb(84, 51, 8)"
+      },
+      "colorTextSuccess": {
+        "$type": "color",
+        "$value": "rgb(14, 124, 58)"
+      },
+      "colorTextUser": {
+        "$type": "color",
+        "$value": "rgb(18, 28, 45)"
+      },
+      "colorTextWarning": {
+        "$type": "color",
+        "$value": "rgb(141, 49, 24)"
+      },
+      "colorTextWarningStrong": {
+        "$type": "color",
+        "$value": "rgb(141, 49, 24)"
+      },
+      "colorTextWeak": {
+        "$type": "color",
+        "$value": "rgb(96, 107, 133)"
+      },
+      "colorTextWeaker": {
+        "$type": "color",
+        "$value": "rgb(139, 147, 170)"
+      },
+      "colorTextWeakest": {
+        "$type": "color",
+        "$value": "rgb(255, 255, 255)"
+      }
+    },
+    "zIndices": {
+      "zIndex0": {
+        "$type": "string",
+        "$value": "0"
+      },
+      "zIndex10": {
+        "$type": "string",
+        "$value": "10"
+      },
+      "zIndex20": {
+        "$type": "string",
+        "$value": "20"
+      },
+      "zIndex30": {
+        "$type": "string",
+        "$value": "30"
+      },
+      "zIndex40": {
+        "$type": "string",
+        "$value": "40"
+      },
+      "zIndex50": {
+        "$type": "string",
+        "$value": "50"
+      },
+      "zIndex60": {
+        "$type": "string",
+        "$value": "60"
+      },
+      "zIndex70": {
+        "$type": "string",
+        "$value": "70"
+      },
+      "zIndex80": {
+        "$type": "string",
+        "$value": "80"
+      },
+      "zIndex90": {
+        "$type": "string",
+        "$value": "90"
+      }
+    }
+  },
+  "extractedAt": "2026-07-27T13:38:58.007Z"
+}

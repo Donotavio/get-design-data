@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Node (build-time snapshot pipeline)
+tools/snapshot/node_modules/
+tools/snapshot/package-lock.json
+
+# Build / distribution artifacts
+build/dist/
+build/work/
+dist/
+*.exe
+
+# Runtime output (generated on the client)
+output/
+
+# Git worktrees
+.claude/worktrees/
+
+# OS
+.DS_Store
+Thumbs.db
