@@ -47,10 +47,24 @@ jobs:
           PLAYWRIGHT_BROWSERS_PATH: "0"
         run: pyinstaller build/get-design-data.spec --noconfirm --distpath build/dist --workpath build/work
 
+      - name: Assinar app (opcional — só se houver certificado)
+        env:
+          CERT_PFX_B64: ${{ secrets.WINDOWS_CERT_PFX_BASE64 }}
+          CERT_PASSWORD: ${{ secrets.WINDOWS_CERT_PASSWORD }}
+        shell: pwsh
+        run: ./build/sign.ps1 -Path "build/dist/get-design-data/get-design-data.exe"
+
       - name: Instalador (Inno Setup)
         run: |
           choco install innosetup -y --no-progress
           & "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" installer/get-design-data.iss
+
+      - name: Assinar instalador (opcional — só se houver certificado)
+        env:
+          CERT_PFX_B64: ${{ secrets.WINDOWS_CERT_PFX_BASE64 }}
+          CERT_PASSWORD: ${{ secrets.WINDOWS_CERT_PASSWORD }}
+        shell: pwsh
+        run: ./build/sign.ps1 -Path "build/installer-out/*.exe"
 
       - name: Zipar a pasta portátil (alternativa ao instalador)
         run: Compress-Archive -Path build/dist/get-design-data/* -DestinationPath build/get-design-data-portable.zip -Force

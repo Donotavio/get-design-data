@@ -24,8 +24,19 @@ git push origin v0.1.0
 A tag dispara o workflow e publica um **Release** com o instalador e o zip anexados
 — é só mandar o link do Release para o cliente.
 
-> Assinatura de código: o workflow não assina. Para evitar o aviso do SmartScreen,
-> baixe o `.exe`, assine com `signtool` (cert EV, idealmente) e então distribua.
+### Assinatura de código (opcional, recomendado)
+
+O workflow **assina automaticamente** o `.exe` e o instalador **se** você
+configurar dois GitHub Secrets (Settings → Secrets and variables → Actions):
+
+- `WINDOWS_CERT_PFX_BASE64` — seu certificado `.pfx` em base64
+  (`base64 -i cert.pfx` no macOS/Linux, ou `certutil -encode` no Windows).
+- `WINDOWS_CERT_PASSWORD` — a senha do `.pfx`.
+
+Sem esses secrets, o build roda normalmente e **pula** a assinatura (o `.exe` sai
+não assinado e o cliente verá o aviso do SmartScreen — *Mais informações →
+Executar assim mesmo*). Um certificado **EV** dá reputação imediata no SmartScreen;
+OV/standard acumula reputação com o tempo. A lógica está em `build/sign.ps1`.
 
 ---
 
