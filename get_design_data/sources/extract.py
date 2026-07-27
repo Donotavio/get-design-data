@@ -98,48 +98,70 @@ def registry_components(registry: Dict[str, Any]) -> List[Dict[str, Any]]:
 
 # --- Galerias (grade de imagens) -------------------------------------------
 
+# Fragmentos de URL que indicam imagem de navegação/asset (não é um projeto).
+_NON_CONTENT_IMG = (
+    "logo", "icon", "avatar", "sprite", "placeholder", "spacer", "blank",
+    "/categories/", "/category/", "/flags/", "/icons/", "og-image", "/emoji", "/badge",
+)
+
+
+def _entry_name(img, anchor, link: Optional[str], base_host: str) -> Optional[str]:
+    """Cadeia de fallback para o nome da entrada."""
+    name = (
+        (img.get("alt") or "").strip()
+        or (img.get("title") or "").strip()
+        or ((anchor.get("title") or "").strip() if anchor else "")
+    )
+    if not name and anchor:
+        name = anchor.get_text(strip=True)[:80]
+    if not name and link:
+        # Ex.: Brutalist -> o link é o próprio site externo; usa o hostname.
+        host = urlparse(link).netloc.replace("www.", "")
+        if host and host != base_host:
+            name = host
+    return name or None
+
+
 def gallery_entries(html: str, base_url: str, limit: int = 60) -> List[Dict[str, Optional[str]]]:
     """Extrai entradas de uma galeria em grade: {name, url, thumbnail}.
 
-    Estratégia genérica: para cada <img>, encontra o <a> ancestral (link do
-    projeto), usa alt/title como nome e o melhor src disponível como thumbnail.
+    Estratégia genérica robusta: para cada <img> de conteúdo (descartando
+    navegação/ícones/categorias), encontra o <a> ancestral (link do projeto ou
+    da página de detalhe) e monta o nome via cadeia de fallback (alt/title/texto/
+    hostname externo). Dedupe por link (ou thumbnail).
     """
     soup = _soup(html)
+    base_host = urlparse(base_url).netloc.replace("www.", "")
     out: List[Dict[str, Optional[str]]] = []
-    seen_thumbs = set()
+    seen = set()
 
     for img in soup.find_all("img"):
         thumb = (
-            img.get("src")
-            or img.get("data-src")
-            or img.get("data-lazy-src")
-            or img.get("data-original")
+            img.get("src") or img.get("data-src")
+            or img.get("data-lazy-src") or img.get("data-original")
         )
         srcset = img.get("srcset") or img.get("data-srcset")
         if not thumb and srcset:
             thumb = srcset.split(",")[0].strip().split(" ")[0]
-        if not thumb:
+        if not thumb or thumb.startswith("data:"):
             continue
-        # ignora ícones/logos pequenos por heurística de nome
         low = thumb.lower()
-        if any(x in low for x in ("logo", "icon", "avatar", "sprite", ".svg")):
-            continue
-        thumb_abs = urljoin(base_url, thumb)
-        if thumb_abs in seen_thumbs:
+        if low.endswith(".svg") or any(x in low for x in _NON_CONTENT_IMG):
             continue
 
+        thumb_abs = urljoin(base_url, thumb)
         anchor = img.find_parent("a", href=True)
         link = urljoin(base_url, anchor["href"]) if anchor else None
-        name = (
-            (img.get("alt") or "").strip()
-            or (img.get("title") or "").strip()
-            or (anchor.get("title") if anchor else "") or ""
-        ).strip()
-        if not name and anchor:
-            name = anchor.get_text(strip=True)[:80]
+        key = link or thumb_abs
+        if key in seen:
+            continue
 
-        seen_thumbs.add(thumb_abs)
-        out.append({"name": name or None, "url": link, "thumbnail": thumb_abs})
+        seen.add(key)
+        out.append({
+            "name": _entry_name(img, anchor, link, base_host),
+            "url": link,
+            "thumbnail": thumb_abs,
+        })
         if len(out) >= limit:
             break
     return out
